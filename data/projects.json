@@ -85,6 +85,65 @@
       "date": "2026-12",
       "featured": true,
       "disclaimer": "Research tool for education and one-week testing. Not investment advice."
+    },
+    {
+      "id": "india-geopolitical-shock-study",
+      "category": "Geopolitical",
+      "title": "India Geopolitical Shock Study",
+      "tagline": "How Indian markets reacted to 25 geopolitical shocks — drawdowns, recovery days, and oil shocks vs ceasefires.",
+      "description": "Event study of Indian markets around 25 verified geopolitical events, with checked closes and a downloadable CSV.",
+      "problem": "Geopolitical headlines are easy to remember and hard to measure. A reader needs the first tradable session, the drawdown, and the days back to the pre-event close.",
+      "built": "An event study of Nifty 50, Bank Nifty, India VIX, USD/INR, Brent, gold, defence and oil marketing stocks around 25 verified events from Pakistan/terror, China, Russia, Middle East/US–Iran–Israel and US trade themes. T0 is the first tradable session. The study reports returns from T0 to T+60, max drawdown, and days to recover. Every event date is confirmed by two sources, and every market series is cross-checked.",
+      "result": "A live study that compares oil shocks with ceasefires and leaves missing prints as N/A. Results can be downloaded as CSV. Education only, not investment advice.",
+      "features": [
+        "25 verified geopolitical events across five themes",
+        "T0 set to the first tradable session",
+        "Returns from T0 to T+60, max drawdown, and days to recover",
+        "Oil shocks compared with ceasefires",
+        "Event dates confirmed by two sources",
+        "Market series cross-checked against a second source",
+        "Downloadable CSV"
+      ],
+      "tech": ["Python", "pandas", "yfinance", "NSE data", "RBI reference rate", "Charting"],
+      "status": "Live",
+      "liveUrl": "https://india-geopolitical-shock-study.apps.grok.bot",
+      "repoUrl": "",
+      "image": "assets/projects/india-geopolitical-shock-study-desktop.jpg",
+      "images": [
+        {
+          "src": "assets/projects/india-geopolitical-shock-study-desktop.jpg",
+          "alt": "India Geopolitical Shock Study home with 25 verified events and headline market moves",
+          "caption": "25 verified events, with the largest event-day fall and deepest drawdown."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-shock-study-cards.jpg",
+          "alt": "Did-you-know cards for Ukraine, ceasefire, and other verified closes",
+          "caption": "Six closes that cut against the headline."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-shock-study-compare.jpg",
+          "alt": "Event-day chart comparing Nifty, Brent, and India VIX for oil shocks",
+          "caption": "Oil shocks and ceasefires, side by side."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-shock-study-event.jpg",
+          "alt": "Ukraine invasion event card with drawdown, recovery days, and Nifty path",
+          "caption": "Pick a shock and read the path from the pre-event close."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-shock-study-heatmap.jpg",
+          "alt": "Heatmap of Nifty returns from the pre-event close through T+60",
+          "caption": "Nifty returns, drawdown, and recovery days."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-shock-study-themes.jpg",
+          "alt": "Average fall by shock type for Pakistan, China, Russia, Middle East, and US trade",
+          "caption": "Average fall by type of shock."
+        }
+      ],
+      "date": "2026-12",
+      "featured": true,
+      "disclaimer": "Independent research for education. Not investment advice."
     }
   ]
 }

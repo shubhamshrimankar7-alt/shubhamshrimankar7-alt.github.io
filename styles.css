@@ -770,10 +770,20 @@ h2 {
   margin: 1.2rem 0;
 }
 
+.case-gallery figure {
+  margin: 0;
+}
+
 .case-gallery img {
   width: 100%;
   border-radius: 0.8rem;
   border: 1px solid var(--line);
+}
+
+.case-gallery figcaption {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.92rem;
 }
 
 .case-block {

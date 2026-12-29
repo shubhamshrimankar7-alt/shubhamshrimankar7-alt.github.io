@@ -127,8 +127,39 @@
       .toLowerCase();
   }
 
+  function projectMatchesFilter(project, filter) {
+    if (normalizeCategory(project.category) === normalizeCategory(filter)) return true;
+    return (project.tags || []).some(function (tag) {
+      return normalizeCategory(tag) === normalizeCategory(filter);
+    });
+  }
+
+  function updateFilterTabs() {
+    const buttons = Array.from(document.querySelectorAll(".project-filters .filter-btn"));
+    buttons.forEach(function (button) {
+      const filter = button.getAttribute("data-filter");
+      if (filter === "all") {
+        button.hidden = false;
+        return;
+      }
+      const hasProjects = projects.some(function (project) {
+        return projectMatchesFilter(project, filter);
+      });
+      button.hidden = !hasProjects;
+    });
+    if (
+      projectFilter !== "all" &&
+      !projects.some(function (project) {
+        return projectMatchesFilter(project, projectFilter);
+      })
+    ) {
+      projectFilter = "all";
+    }
+  }
+
   function applyProjectFilter(filter) {
     projectFilter = filter || "all";
+    updateFilterTabs();
     const buttons = Array.from(document.querySelectorAll(".project-filters .filter-btn"));
     buttons.forEach(function (button) {
       const active = button.getAttribute("data-filter") === projectFilter;
@@ -139,10 +170,7 @@
       projectFilter === "all"
         ? projects
         : projects.filter(function (project) {
-            if (normalizeCategory(project.category) === normalizeCategory(projectFilter)) return true;
-            return (project.tags || []).some(function (tag) {
-              return normalizeCategory(tag) === normalizeCategory(projectFilter);
-            });
+            return projectMatchesFilter(project, projectFilter);
           });
     renderProjects(visible, projectFilter);
   }
@@ -237,11 +265,14 @@
     const gallery = (project.images || [])
       .map(function (image) {
         return (
+          "<figure>" +
           '<img src="' +
           escapeHtml(image.src) +
           '" alt="' +
           escapeHtml(image.alt || project.title) +
-          '">'
+          '">' +
+          (image.caption ? "<figcaption>" + escapeHtml(image.caption) + "</figcaption>" : "") +
+          "</figure>"
         );
       })
       .join("");
@@ -358,6 +389,7 @@
       })
       .then(function (payload) {
         projects = Array.isArray(payload.projects) ? payload.projects : [];
+        updateFilterTabs();
         applyProjectFilter(projectFilter);
         syncCaseFromHash();
       })
