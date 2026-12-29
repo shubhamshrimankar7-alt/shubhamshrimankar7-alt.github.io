@@ -44,6 +44,10 @@
       "label": "BlackRock Form 10-Q for the quarter ended 30 September 2026, filed 4 November 2026",
       "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm"
     },
+    "10q2025q3": {
+      "label": "BlackRock Form 10-Q for the quarter ended 30 September 2025, filed 5 November 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312525267043/blk-20250930.htm"
+    },
     "earn2026q3": {
       "label": "BlackRock Q3 2026 earnings release, Exhibit 99.1 to Form 8-K filed 14 October 2026",
       "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm"
@@ -161,6 +165,23 @@
     {"year": 2024, "total": 11551251, "netFlows": 641351, "etf": 4230375, "active": 2868402, "nonEtfIndex": 3531811, "cash": 920663, "advisory": 0, "privateMarkets": 211974, "source": "10k2025", "note": "2024 product split restated in the FY2025 Form 10-K after the Q1 2025 presentation change. Private markets AUM from the FY2025 Form 10-K alternatives table."},
     {"year": 2025, "total": 14041518, "netFlows": 698261, "etf": 5467710, "active": 3432743, "nonEtfIndex": 4060333, "cash": 1080732, "advisory": 0, "privateMarkets": 322624, "source": "10k2025", "note": "Investment-style presentation: Active, ETFs, Non-ETF index, Cash management. Private markets AUM is a subset of alternatives, not an additive slice of the style split."}
   ],
+  "ytd2026": {
+    "label": "Nine months ended 30 September 2026",
+    "shortLabel": "9M 2026",
+    "periodNote": "January through September 2026. Not a full-year result.",
+    "source": "10q2026q3",
+    "earningsSource": "earn2026q3",
+    "xbrlSource": "xbrlNew",
+    "metrics": [
+      {"id": "revenue", "label": "Revenue", "y2026": 21534, "y2025": 17208, "unit": "USD millions", "display2026": "$21.534B", "display2025": "$17.208B", "yoyPct": 25.1, "yoyKind": "percent", "source2026": "10q2026q3", "source2025": "10q2026q3", "note": "GAAP total revenue. XBRL and the Q3 2026 earnings release match the Form 10-Q."},
+      {"id": "operatingIncome", "label": "GAAP operating income", "y2026": 7603, "y2025": 5384, "unit": "USD millions", "display2026": "$7.603B", "display2025": "$5.384B", "yoyPct": 41.2, "yoyKind": "percent", "source2026": "10q2026q3", "source2025": "10q2026q3", "note": "GAAP operating income. XBRL and the earnings release match."},
+      {"id": "operatingMargin", "label": "GAAP operating margin", "y2026": 35.3, "y2025": 31.3, "unit": "percent", "display2026": "35.3%", "display2025": "31.3%", "yoyPct": 4.0, "yoyKind": "percentage_points", "source2026": "10q2026q3", "source2025": "10q2026q3", "note": "Reported margin. Recomputed as operating income divided by revenue: 35.3% and 31.3%. Earnings release reports a 400 bp increase."},
+      {"id": "adjOperatingMargin", "label": "As-adjusted operating margin", "y2026": 46.2, "y2025": 43.8, "unit": "percent", "display2026": "46.2%", "display2025": "43.8%", "yoyPct": 2.4, "yoyKind": "percentage_points", "source2026": "10q2026q3", "source2025": "10q2026q3", "note": "Non-GAAP. Earnings release reports a 240 bp increase. As-adjusted operating income was $8,915 million versus $6,752 million."},
+      {"id": "dilutedEps", "label": "GAAP diluted EPS", "y2026": 36.82, "y2025": 28.21, "unit": "USD", "display2026": "$36.82", "display2025": "$28.21", "yoyPct": 30.5, "yoyKind": "percent", "source2026": "10q2026q3", "source2025": "10q2026q3", "note": "XBRL and the earnings release match the Form 10-Q."},
+      {"id": "adjDilutedEps", "label": "As-adjusted diluted EPS", "y2026": 42.37, "y2025": 34.89, "unit": "USD", "display2026": "$42.37", "display2025": "$34.89", "yoyPct": 21.4, "yoyKind": "percent", "source2026": "10q2026q3", "source2025": "10q2026q3", "note": "Non-GAAP. Earnings release matches the Form 10-Q."},
+      {"id": "netFlows", "label": "Net inflows", "y2026": 526890, "y2025": 356550, "unit": "USD millions", "display2026": "$526.9B", "display2025": "$356.6B", "yoyPct": 47.8, "yoyKind": "percent", "source2026": "10q2026q3", "source2025": "10q2025q3", "note": "Form 10-Q for Q3 2026 reports $526,890 million for the nine months ended 30 September 2026. The earnings release rounds year-to-date net flows to $527 billion. The Q3 2026 flow table has no nine-month 2025 column. Nine-month 2025 net inflows of $356,550 million are from the Form 10-Q for the quarter ended 30 September 2025."}
+    ]
+  },
   "latest": {
     "period": "Q3 2026",
     "asOf": "2026-09-30",

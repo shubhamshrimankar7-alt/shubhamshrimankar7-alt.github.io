@@ -115,6 +115,48 @@
   margin-bottom: 1.2rem;
 }
 
+.ytd-block {
+  margin-top: 1.6rem;
+}
+
+.ytd-head h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.ytd-grid {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.1rem;
+}
+
+.ytd-card {
+  padding: 1.1rem 1.05rem 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(125, 211, 252, 0.08), transparent 46%), var(--bg-card);
+}
+
+.ytd-card .stat-value {
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+}
+
+.ytd-compare {
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.ytd-change {
+  display: inline-flex;
+  margin-top: 0.65rem;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(125, 211, 252, 0.35);
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+}
+
 .stat-card,
 .takeaway,
 .fact-card,
@@ -369,6 +411,10 @@ table.data th {
 }
 
 @media (min-width: 760px) {
+  .ytd-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .study-hero-inner {
     grid-template-columns: minmax(0, 1.15fr) minmax(16rem, 0.85fr);
     gap: 2rem;
@@ -390,6 +436,10 @@ table.data th {
 }
 
 @media (min-width: 1040px) {
+  .ytd-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
   .stat-strip,
   .fact-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
