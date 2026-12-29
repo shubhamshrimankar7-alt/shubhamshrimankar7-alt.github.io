@@ -18,8 +18,84 @@
   color: var(--text);
 }
 
-.case-hero {
-  padding: 4.2rem 0 1.5rem;
+.study-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 4.4rem 0 2.2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.study-hero-inner {
+  display: grid;
+  gap: 1.4rem;
+  align-items: end;
+}
+
+.hero-glow {
+  position: absolute;
+  inset: auto -10% -30% 30%;
+  height: 70%;
+  background: radial-gradient(ellipse at center, rgba(125, 211, 252, 0.22), transparent 68%);
+  pointer-events: none;
+  animation: hero-glow 7s ease-in-out infinite;
+}
+
+.hero-chart {
+  position: absolute;
+  right: -4%;
+  bottom: 0;
+  width: min(62vw, 46rem);
+  height: auto;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.hero-chart-fill {
+  fill: rgba(125, 211, 252, 0.08);
+}
+
+.hero-chart-line {
+  fill: none;
+  stroke: #7dd3fc;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-dasharray: 980;
+  stroke-dashoffset: 980;
+  animation: hero-draw 1.8s ease forwards;
+  filter: drop-shadow(0 0 10px rgba(125, 211, 252, 0.45));
+}
+
+.hero-aum-card {
+  position: relative;
+  z-index: 1;
+  padding: 1.25rem 1.2rem 1.3rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(12px);
+}
+
+.hero-aum {
+  margin: 0.4rem 0 0.35rem;
+  font-family: var(--serif);
+  font-size: clamp(3.2rem, 8vw, 5.4rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+}
+
+.hero-chart-caption {
+  margin: 0.7rem 0 0;
+  color: var(--faint);
+  font-size: 0.78rem;
+}
+
+@keyframes hero-draw {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes hero-glow {
+  0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.8; }
+  50% { transform: translate3d(-4%, -3%, 0); opacity: 1; }
 }
 
 .stat-strip,
@@ -293,6 +369,11 @@ table.data th {
 }
 
 @media (min-width: 760px) {
+  .study-hero-inner {
+    grid-template-columns: minmax(0, 1.15fr) minmax(16rem, 0.85fr);
+    gap: 2rem;
+  }
+
   .stat-strip,
   .takeaway-grid,
   .fact-grid,
@@ -328,9 +409,25 @@ table.data th {
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .hero-chart-line {
+    stroke-dashoffset: 0;
+    animation: none;
+  }
+
+  .hero-glow {
+    animation: none;
+  }
+}
+
 @media (max-width: 720px) {
-  .case-hero {
-    padding-top: 2.4rem;
+  .study-hero {
+    padding-top: 2.5rem;
+  }
+
+  .hero-chart {
+    width: 92vw;
+    opacity: 0.55;
   }
 
   .chart-box,
