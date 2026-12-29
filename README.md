@@ -24,7 +24,7 @@ Projects are data-driven. The page reads `data/projects.json` and renders cards 
 2. Open `data/projects.json`.
 3. Copy the existing project object and fill in the new entry.
 4. Keep `id` unique and URL-safe, for example `market-notes-app`.
-5. Set `category` to `Business`, `Financial`, or `Geopolitical` so the project appears under the matching filter tab.
+5. Set `category` to `Business`, `Financial`, or `Geopolitical` so the project appears under the matching filter tab. Empty category tabs stay hidden until that category has at least one project.
 6. Commit and push to `main`. After GitHub Pages updates, the new card and case study appear on the site.
 
 Required fields:
@@ -45,7 +45,7 @@ Required fields:
 | `liveUrl` | Public URL, or `""` if none |
 | `repoUrl` | Repository URL, or `""` if none |
 | `image` | Card and case-study cover image |
-| `images` | Gallery array of `{ "src", "alt" }` |
+| `images` | Gallery array of `{ "src", "alt", "caption" }` |
 | `date` | `YYYY-MM` or `YYYY-MM-DD` |
 | `featured` | `true` to use the wide featured layout |
 | `disclaimer` | Optional note shown on the case study |
