@@ -1,0 +1,57 @@
+{
+  "projects": [
+    {
+      "id": "indian-stock-quant",
+      "category": "Financial",
+      "title": "Indian Stock Quant",
+      "tagline": "Any-NSE-stock X-Ray with a 100-point score, live market strip, and daily research notes.",
+      "description": "A research web app for Indian equities and mutual funds. Search any NSE stock and read a structured Strong / Neutral / Red Flag breakdown in one view.",
+      "problem": "Indian market research is scattered across quotes, filings, fund NAVs, and end-of-day notes. Growth, quality, safety, valuation, and technicals usually have to be assembled by hand before a reader can see what is strong and what is a red flag.",
+      "built": "A research desk that scores any NSE stock on a 100-point rubric across 24 metrics in five pillars: Growth, Quality, Safety, Valuation, and Technicals. Each metric shows the actual value against standard, neutral, and red-flag ranges. The same app includes a live market strip for Nifty 50, Sensex, and Nifty Next 50 with source and as-of timestamps; Nifty 50 and Nifty Next 50 scanners; mutual fund scorecards from AMFI NAV data; a 9 AM pre-market tracker; a daily market close note; and a one-week watchlist.",
+      "result": "A single research surface where a stock, index, or fund can be inspected quickly, with missing fields left as N/A rather than filled in. The app is a research tool for education and one-week testing. It is not investment advice.",
+      "features": [
+        "Any-NSE-stock X-Ray with a 100-point score across 24 metrics in five pillars",
+        "Each metric shows the actual value versus standard, neutral, and red-flag ranges",
+        "Live market strip for Nifty 50, Sensex, and Nifty Next 50 with source and as-of timestamps",
+        "Nifty 50 and Nifty Next 50 scanners",
+        "Mutual fund scorecards using AMFI NAV data",
+        "9 AM pre-market tracker and daily market close note",
+        "One-week watchlist"
+      ],
+      "tech": ["Python", "pandas", "yfinance", "NSE bhavcopy", "Scoring engine", "SQLite"],
+      "status": "Live",
+      "liveUrl": "https://indian-stock-quant.apps.grok.bot",
+      "repoUrl": "",
+      "image": "assets/projects/indian-stock-quant-desktop.jpg",
+      "images": [
+        {
+          "src": "assets/projects/indian-stock-quant-desktop.jpg",
+          "alt": "Indian Stock Quant desktop home with live Nifty 50, Sensex, and Nifty Next 50 quotes"
+        },
+        {
+          "src": "assets/projects/indian-stock-quant-xray.jpg",
+          "alt": "Indian Stock Quant X-Ray view for Reliance Industries with composite score and five pillars"
+        },
+        {
+          "src": "assets/projects/indian-stock-quant-metrics.jpg",
+          "alt": "Indian Stock Quant metric table showing actual values against standard, neutral, and red-flag ranges"
+        },
+        {
+          "src": "assets/projects/indian-stock-quant-funds.jpg",
+          "alt": "Indian Stock Quant mutual fund scorecard using AMFI NAV data"
+        },
+        {
+          "src": "assets/projects/indian-stock-quant-mobile.jpg",
+          "alt": "Indian Stock Quant mobile layout with live index cards"
+        },
+        {
+          "src": "assets/projects/indian-stock-quant-mobile-xray.jpg",
+          "alt": "Indian Stock Quant mobile X-Ray result for Reliance Industries"
+        }
+      ],
+      "date": "2026-12",
+      "featured": true,
+      "disclaimer": "Research tool for education and one-week testing. Not investment advice."
+    }
+  ]
+}
