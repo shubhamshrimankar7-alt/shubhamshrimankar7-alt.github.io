@@ -7,7 +7,7 @@
   const nav = document.getElementById("site-nav");
   const toggle = document.querySelector(".nav-toggle");
   const navLinks = Array.from(document.querySelectorAll(".site-nav a"));
-  const sections = ["projects", "about", "skills", "repos", "contact"]
+  const sections = ["focus", "projects", "about", "skills", "repos", "contact"]
     .map(function (id) {
       return document.getElementById(id);
     })
@@ -22,6 +22,8 @@
 
   let projects = [];
   let lastFocus = null;
+  let projectFilter = "all";
+  const PAGE_TITLE = "Shubham Shrimankar — Data Analyst · Business, Financial & Geopolitical Analysis";
 
   function closeMenu() {
     if (!nav || !toggle) return;
@@ -119,10 +121,37 @@
     return date.toLocaleDateString("en-US", { year: "numeric", month: "short" });
   }
 
-  function renderProjects(list) {
+  function normalizeCategory(value) {
+    return String(value || "")
+      .trim()
+      .toLowerCase();
+  }
+
+  function applyProjectFilter(filter) {
+    projectFilter = filter || "all";
+    const buttons = Array.from(document.querySelectorAll(".project-filters .filter-btn"));
+    buttons.forEach(function (button) {
+      const active = button.getAttribute("data-filter") === projectFilter;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    const visible =
+      projectFilter === "all"
+        ? projects
+        : projects.filter(function (project) {
+            return normalizeCategory(project.category) === normalizeCategory(projectFilter);
+          });
+    renderProjects(visible, projectFilter);
+  }
+
+  function renderProjects(list, filter) {
     if (!projectGrid) return;
     if (!list.length) {
-      projectGrid.innerHTML = "<p class='muted'>No projects are listed yet.</p>";
+      const label =
+        filter && filter !== "all"
+          ? "No " + filter + " projects are listed yet."
+          : "No projects are listed yet.";
+      projectGrid.innerHTML = "<p class='muted'>" + escapeHtml(label) + "</p>";
       return;
     }
     projectGrid.innerHTML = list
@@ -156,6 +185,9 @@
           '<span class="status-pill">' +
           escapeHtml(project.status || "Project") +
           "</span>" +
+          (project.category
+            ? '<span class="project-date">' + escapeHtml(project.category) + "</span>"
+            : "") +
           '<span class="project-date">' +
           formatDate(project.date) +
           "</span>" +
@@ -226,6 +258,9 @@
       '<span class="status-pill">' +
       escapeHtml(project.status || "Project") +
       "</span>" +
+      (project.category
+        ? '<span class="project-date">' + escapeHtml(project.category) + "</span>"
+        : "") +
       '<span class="project-date">' +
       formatDate(project.date) +
       "</span></div>" +
@@ -273,7 +308,7 @@
     if (!caseStudy || caseStudy.hidden) return;
     caseStudy.hidden = true;
     document.body.style.overflow = "";
-    document.title = "Shubham Shrimankar — Data Analyst & Independent Financial Research";
+    document.title = PAGE_TITLE;
     if (location.hash.indexOf("#/projects/") === 0) {
       history.replaceState(null, "", "#projects");
     }
@@ -310,7 +345,7 @@
       })
       .then(function (payload) {
         projects = Array.isArray(payload.projects) ? payload.projects : [];
-        renderProjects(projects);
+        applyProjectFilter(projectFilter);
         syncCaseFromHash();
       })
       .catch(function () {
@@ -440,6 +475,12 @@
         );
       });
   }
+
+  Array.from(document.querySelectorAll(".project-filters .filter-btn")).forEach(function (button) {
+    button.addEventListener("click", function () {
+      applyProjectFilter(button.getAttribute("data-filter"));
+    });
+  });
 
   loadProjects();
   loadRepos();

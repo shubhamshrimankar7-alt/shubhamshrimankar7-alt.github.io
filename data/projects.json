@@ -2,6 +2,7 @@
   "projects": [
     {
       "id": "indian-stock-quant",
+      "category": "Financial",
       "title": "Indian Stock Quant",
       "tagline": "Any-NSE-stock X-Ray with a 100-point score, live market strip, and daily research notes.",
       "description": "A research web app for Indian equities and mutual funds. Search any NSE stock and read a structured Strong / Neutral / Red Flag breakdown in one view.",

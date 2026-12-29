@@ -1,6 +1,6 @@
 # Shubham Shrimankar — Portfolio
 
-Static personal portfolio for Shubham Shrimankar: Data Analyst and Independent Financial Research.
+Static personal portfolio for Shubham Shrimankar: Data Analyst working across Business Analysis, Financial Research, and Geopolitical Analysis.
 
 Live site: [https://shubhamshrimankar7-alt.github.io](https://shubhamshrimankar7-alt.github.io)
 
@@ -24,13 +24,15 @@ Projects are data-driven. The page reads `data/projects.json` and renders cards 
 2. Open `data/projects.json`.
 3. Copy the existing project object and fill in the new entry.
 4. Keep `id` unique and URL-safe, for example `market-notes-app`.
-5. Commit and push to `main`. After GitHub Pages updates, the new card and case study appear on the site.
+5. Set `category` to `Business`, `Financial`, or `Geopolitical` so the project appears under the matching filter tab.
+6. Commit and push to `main`. After GitHub Pages updates, the new card and case study appear on the site.
 
 Required fields:
 
 | Field | Purpose |
 | --- | --- |
 | `id` | Unique slug used in `#/projects/<id>` |
+| `category` | Focus area: `Business`, `Financial`, or `Geopolitical` |
 | `title` | Project name |
 | `tagline` | One-line summary on the card |
 | `description` | Short overview |
@@ -53,6 +55,7 @@ Example skeleton:
 ```json
 {
   "id": "example-project",
+  "category": "Business",
   "title": "Example Project",
   "tagline": "One-line summary.",
   "description": "Short overview.",

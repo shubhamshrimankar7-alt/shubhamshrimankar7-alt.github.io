@@ -245,6 +245,10 @@ main,
   font-size: 0.72rem;
 }
 
+.eyebrow {
+  max-width: 28rem;
+}
+
 h1,
 h2,
 h3 {
@@ -330,17 +334,6 @@ h1 {
   color: var(--text);
 }
 
-.hero-panel,
-.project-card,
-.skill-card,
-.repo-card,
-.contact-card,
-.disclaimer,
-.case-panel {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 40%), var(--bg-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-}
 
 .hero-panel {
   padding: 1.2rem;
@@ -450,9 +443,65 @@ h2 {
 .project-grid,
 .skill-grid,
 .repo-grid,
-.contact-grid {
+.contact-grid,
+.focus-grid {
   display: grid;
   gap: 1rem;
+}
+
+.focus-card,
+.project-card,
+.skill-card,
+.repo-card,
+.contact-card,
+.disclaimer,
+.case-panel,
+.hero-panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 40%), var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.focus-card {
+  padding: 1.3rem 1.2rem 1.35rem;
+  min-height: 100%;
+}
+
+.focus-card h3 {
+  margin: 0.45rem 0 0.7rem;
+  font-size: 1.85rem;
+}
+
+.focus-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0 0 1.2rem;
+}
+
+.filter-btn {
+  min-height: 2.45rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.is-active {
+  color: #000;
+  background: var(--text);
+  border-color: var(--text);
 }
 
 .project-card {
@@ -510,6 +559,7 @@ h2 {
 .repo-card h3,
 .contact-card h3,
 .disclaimer h3,
+.focus-card h3,
 .case-panel h2 {
   margin: 0 0 0.55rem;
   font-size: 1.7rem;
@@ -798,6 +848,12 @@ h2 {
   }
 
   .contact-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .focus-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
