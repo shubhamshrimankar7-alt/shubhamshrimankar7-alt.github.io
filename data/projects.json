@@ -1,6 +1,39 @@
 {
   "projects": [
     {
+      "id": "blackrock-business-analysis",
+      "category": "Business",
+      "tags": ["Business", "Financial"],
+      "title": "BlackRock Business Analysis",
+      "tagline": "A sourced case study of fees, AUM, iShares, acquisitions, and the Jio BlackRock venture.",
+      "description": "Flagship business analysis of BlackRock, Inc. Built from SEC filings and official publications.",
+      "problem": "BlackRock's scale is easy to quote and hard to audit. Fees, flows, acquisitions, and the India joint venture sit in different filings.",
+      "built": "A full case-study page with charts, sourced fact cards, and a downloadable dataset.",
+      "result": "A visual briefing a reader can inspect line by line. Education only, not investment advice.",
+      "features": [
+        "Executive takeaways tied to filings",
+        "Revenue mix, AUM, flows, and profitability charts",
+        "Peer AUM using official published figures",
+        "Acquisition timeline and India regulatory path",
+        "Downloadable CSV with source columns"
+      ],
+      "tech": ["SEC filings", "Chart.js", "Business analysis", "CSV"],
+      "status": "Live",
+      "liveUrl": "",
+      "pageUrl": "projects/blackrock/",
+      "repoUrl": "",
+      "image": "assets/projects/blackrock-case-study-cover.jpg",
+      "images": [
+        {
+          "src": "assets/projects/blackrock-case-study-cover.jpg",
+          "alt": "BlackRock business analysis cover with a rising chart on a black field"
+        }
+      ],
+      "date": "2026-12",
+      "featured": true,
+      "disclaimer": "Independent research for education. Not investment advice. Not affiliated with BlackRock."
+    },
+    {
       "id": "indian-stock-quant",
       "category": "Financial",
       "title": "Indian Stock Quant",
