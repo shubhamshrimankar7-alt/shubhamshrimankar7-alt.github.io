@@ -87,6 +87,59 @@
       "disclaimer": "Research tool for education and one-week testing. Not investment advice."
     },
     {
+      "id": "india-geopolitical-risk-monitor",
+      "category": "Geopolitical",
+      "title": "India Geopolitical Risk Monitor",
+      "tagline": "A live daily risk desk scoring seven geopolitical theatres for India and linking them to markets.",
+      "description": "A live daily desk that scores seven India-facing geopolitical theatres and links each reading to markets.",
+      "problem": "Geopolitical risk for India arrives as scattered headlines. A reader needs one daily reading, a score for each theatre, and the market prints that sit beside it.",
+      "built": "A live desk built from GDELT 2.0 events and Google News RSS filtered to India. It scores seven theatres: China & LAC, Pakistan/Kashmir, Middle East/oil & shipping including US–Iran–Israel, US trade & tariffs, Russia, Indo-Pacific & maritime, and Neighbourhood. Each 0–100 theatre score uses event volume versus a 30-day baseline, tone, and momentum. The overall India Risk Index uses Calm, Elevated, and High Alert bands. Linked markets include Nifty, VIX, USD/INR with an RBI cross-check, Brent, sector indices, and defence stocks, each with source and as-of time. The desk also publishes a daily brief and auto-refreshes.",
+      "result": "One daily India risk reading, with theatre scores and sourced market values on the same screen. Missing prints stay N/A. Education only, not investment advice.",
+      "features": [
+        "GDELT 2.0 events and Google News RSS filtered to India",
+        "Seven theatre scores from 0 to 100",
+        "India Risk Index with Calm, Elevated, and High Alert bands",
+        "Linked markets with source and as-of on every value",
+        "USD/INR cross-checked against the RBI reference rate",
+        "Daily brief and auto-refresh"
+      ],
+      "tech": ["Next.js", "Python/TypeScript data pipeline", "GDELT", "NSE/Moneycontrol/Yahoo", "RBI", "Database", "Scheduled jobs"],
+      "status": "Live",
+      "liveUrl": "https://india-geopolitical-risk.apps.grok.bot",
+      "repoUrl": "",
+      "image": "assets/projects/india-geopolitical-risk-desktop.jpg",
+      "images": [
+        {
+          "src": "assets/projects/india-geopolitical-risk-desktop.jpg",
+          "alt": "India Geopolitical Risk Monitor home with the India Risk Index and bearing radar",
+          "caption": "India Risk Index and seven theatre bearings."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-risk-theatres.jpg",
+          "alt": "Theatre score bars and cards for China, Pakistan, Middle East, and US trade",
+          "caption": "Seven theatres, scored against a 30-day baseline."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-risk-chart.jpg",
+          "alt": "Charts comparing the India Risk Index and China theatre score with Nifty 50",
+          "caption": "Risk index and theatre scores beside Nifty 50."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-risk-markets.jpg",
+          "alt": "Linked market cards for Nifty, VIX, Brent, sector indices, and defence stocks",
+          "caption": "Linked markets, each with source and as-of time."
+        },
+        {
+          "src": "assets/projects/india-geopolitical-risk-brief.jpg",
+          "alt": "Evening brief and latest geopolitical headline timeline",
+          "caption": "Daily brief and latest feed."
+        }
+      ],
+      "date": "2026-12",
+      "featured": true,
+      "disclaimer": "Independent research for education. Not investment advice."
+    },
+    {
       "id": "india-geopolitical-shock-study",
       "category": "Geopolitical",
       "title": "India Geopolitical Shock Study",
