@@ -67,6 +67,21 @@
     return new Chart(canvas, config);
   }
 
+  function yoyText(metric) {
+    const sign = metric.yoyPct > 0 ? "+" : "";
+    if (metric.yoyKind === "percentage_points") return sign + metric.yoyPct.toFixed(1) + " pp vs 9M 2025";
+    return sign + metric.yoyPct.toFixed(1) + "% vs 9M 2025";
+  }
+
+  function renderYtd(data) {
+    const block = data.ytd2026;
+    const grid = document.getElementById("ytd-grid");
+    if (!block || !grid) return;
+    grid.innerHTML = block.metrics.map(function (metric) {
+      return '<article class="ytd-card reveal"><p class="stat-kicker">' + metric.label + '</p><p class="stat-value">' + metric.display2026 + '</p><p class="ytd-compare">9M 2025: ' + metric.display2025 + '</p><span class="ytd-change">' + yoyText(metric) + '</span><p class="stat-note">Nine months ended 30 Sep 2026</p></article>';
+    }).join("");
+  }
+
   function renderTakeaways(data) {
     const items = [
       ["Scale is the product", "AUM was $14.042 trillion at 31 Dec 2025 and $15.488 trillion at 30 Sep 2026.", "10k2025"],
@@ -382,12 +397,23 @@
       mismatches += 1;
       notes.push("Q3 2026 AUM split");
     }
+    (data.ytd2026 && data.ytd2026.metrics || []).forEach(function (metric) {
+      checked += 1;
+      let expected;
+      if (metric.yoyKind === "percentage_points") expected = Math.round((metric.y2026 - metric.y2025) * 10) / 10;
+      else expected = Math.round(((metric.y2026 / metric.y2025) - 1) * 1000) / 10;
+      if (expected !== metric.yoyPct) {
+        mismatches += 1;
+        notes.push(metric.id + " YoY");
+      }
+    });
     const text = checked + " checks. " + mismatches + " mismatches remaining." + (notes.length ? " " + notes.join("; ") : " Revenue lines, AUM sleeves, and GAAP margins recomputed from the published dataset.");
     document.getElementById("audit-summary").textContent = text;
   }
 
   function boot(data) {
     chartDefaults();
+    renderYtd(data);
     renderTakeaways(data);
     renderFacts(data);
     renderModel(data);
