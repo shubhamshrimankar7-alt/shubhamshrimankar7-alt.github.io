@@ -114,7 +114,7 @@
         <header class="section-head reveal">
           <p class="section-kicker">01 — Projects</p>
           <h2 id="projects-title">Selected work</h2>
-          <p class="section-lead">Each project is loaded from a single data file. Open a card for the full case study.</p>
+          <p class="section-lead">Research tools and analytics products. Open a project for the full case study.</p>
         </header>
         <div class="project-grid" id="project-grid">
           <p class="muted" id="projects-status">Loading projects…</p>
@@ -167,7 +167,7 @@
         <header class="section-head reveal">
           <p class="section-kicker">04 — Open Source</p>
           <h2 id="repos-title">Repositories</h2>
-          <p class="section-lead">Public GitHub repositories are fetched automatically. New repos appear here without a site rebuild.</p>
+          <p class="section-lead">Public GitHub repositories, updated automatically as new work is published.</p>
         </header>
         <div class="repo-grid" id="repo-grid">
           <p class="muted" id="repos-status">Loading public repositories…</p>
@@ -229,7 +229,10 @@
   <div class="case-study" id="case-study" hidden>
     <div class="case-backdrop" data-close-case></div>
     <article class="case-panel" role="dialog" aria-modal="true" aria-labelledby="case-title" tabindex="-1">
-      <button class="case-close" type="button" data-close-case aria-label="Close case study">Close</button>
+      <div class="case-toolbar">
+        <p class="section-kicker">Case study</p>
+        <button class="case-close" type="button" data-close-case aria-label="Close case study">Close</button>
+      </div>
       <div id="case-body"></div>
     </article>
   </div>

@@ -216,7 +216,6 @@
       : "";
 
     caseBody.innerHTML =
-      '<p class="section-kicker">Case study</p>' +
       '<h2 id="case-title">' +
       escapeHtml(project.title) +
       "</h2>" +
@@ -363,7 +362,7 @@
             escapeHtml(repo.name) +
             "</h3>" +
             "<p>" +
-            escapeHtml(repo.description || "Public repository.") +
+            escapeHtml(repo.description || "Public GitHub repository.") +
             "</p>" +
             '<div class="repo-meta">' +
             "<span>" +
