@@ -843,9 +843,6 @@ h2 {
     grid-template-columns: 1fr;
   }
 
-  .skill-wide {
-    grid-column: 1 / -1;
-  }
 
   .contact-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -863,9 +860,6 @@ h2 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .skill-wide {
-    grid-column: span 3;
-  }
 
   .repo-grid {
     grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));

@@ -147,9 +147,14 @@
   function renderProjects(list, filter) {
     if (!projectGrid) return;
     if (!list.length) {
+      const labels = {
+        Business: "Business Analysis",
+        Financial: "Financial Research",
+        Geopolitical: "Geopolitical Analysis"
+      };
       const label =
         filter && filter !== "all"
-          ? "No " + filter + " projects are listed yet."
+          ? "No " + (labels[filter] || filter) + " projects are listed yet."
           : "No projects are listed yet.";
       projectGrid.innerHTML = "<p class='muted'>" + escapeHtml(label) + "</p>";
       return;
