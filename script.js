@@ -139,7 +139,10 @@
       projectFilter === "all"
         ? projects
         : projects.filter(function (project) {
-            return normalizeCategory(project.category) === normalizeCategory(projectFilter);
+            if (normalizeCategory(project.category) === normalizeCategory(projectFilter)) return true;
+            return (project.tags || []).some(function (tag) {
+              return normalizeCategory(tag) === normalizeCategory(projectFilter);
+            });
           });
     renderProjects(visible, projectFilter);
   }
@@ -172,12 +175,13 @@
             escapeHtml(project.liveUrl) +
             '" rel="noopener noreferrer" target="_blank">Open live app</a>'
           : "";
+        const caseHref = project.pageUrl ? project.pageUrl : "#/projects/" + project.id;
         return (
           '<article class="project-card reveal' +
           featured +
           '">' +
-          '<a class="project-media" href="#/projects/' +
-          escapeHtml(project.id) +
+          '<a class="project-media" href="' +
+          escapeHtml(caseHref) +
           '">' +
           '<img src="' +
           escapeHtml(project.image) +
@@ -207,8 +211,8 @@
           tags +
           "</ul>" +
           '<div class="project-actions">' +
-          '<a class="btn btn-ghost" href="#/projects/' +
-          escapeHtml(project.id) +
+          '<a class="btn btn-ghost" href="' +
+          escapeHtml(caseHref) +
           '">Read case study</a>' +
           live +
           "</div></div></article>"
@@ -329,6 +333,10 @@
     const project = projects.find(function (item) {
       return item.id === match[1];
     });
+    if (project && project.pageUrl) {
+      window.location.href = project.pageUrl;
+      return;
+    }
     if (project) openCaseStudy(project);
   }
 
