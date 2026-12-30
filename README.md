@@ -1,6 +1,6 @@
 # Shubham Shrimankar — Portfolio
 
-Static personal portfolio for Shubham Shrimankar: Data Analyst working across Business Analysis, Financial Research, and Geopolitical Analysis.
+Static personal portfolio for Shubham Shrimankar: Business, Financial, and Geopolitical Analysis. Telecom QC professional building expertise in data, financial and geopolitical analysis.
 
 Live site: [https://shubhamshrimankar7-alt.github.io](https://shubhamshrimankar7-alt.github.io)
 
