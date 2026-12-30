@@ -23,7 +23,7 @@
   let projects = [];
   let lastFocus = null;
   let projectFilter = "all";
-  const PAGE_TITLE = "Shubham Shrimankar — Data Analyst · Business, Financial & Geopolitical Analysis";
+  const PAGE_TITLE = "Shubham Shrimankar — Business, Financial & Geopolitical Analysis";
 
   function closeMenu() {
     if (!nav || !toggle) return;
