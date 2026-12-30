@@ -230,7 +230,7 @@ main,
 .card-kicker,
 .panel-kicker,
 .status-pill,
-.skill-card span {
+.skill-card-top > span:first-child {
   font-family: var(--mono);
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -318,6 +318,7 @@ h1 {
 
 .hero-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 1.1rem;
   list-style: none;
   margin: 1.4rem 0 0;
@@ -603,15 +604,38 @@ h2 {
   padding: 1.25rem 1.15rem 1.3rem;
 }
 
-.skill-card span {
+.skill-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.skill-card-top > span:first-child {
   color: var(--accent);
   font-size: 0.7rem;
+}
+
+.skill-card .status-pill {
+  letter-spacing: 0.08em;
+  font-size: 0.62rem;
+}
+
+.skill-card .status-pill.is-developing {
+  border-color: var(--line-strong);
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.03);
 }
 
 .skill-card h3,
 .repo-card h3,
 .contact-card h3 {
   margin-top: 0.55rem;
+}
+
+.contact-card h3 {
+  overflow-wrap: anywhere;
 }
 
 .repo-card,
@@ -855,7 +879,7 @@ h2 {
 
 
   .contact-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -870,6 +894,9 @@ h2 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  .contact-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 
   .repo-grid {
     grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));
