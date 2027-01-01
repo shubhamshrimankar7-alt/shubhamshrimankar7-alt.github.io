@@ -1,0 +1,29 @@
+{
+  "note": "Starter names for research. Prices are not stored here. Import a price CSV you are allowed to use, or wait until a permitted price source is added.",
+  "symbols": [
+    { "symbol": "RELIANCE", "name": "Reliance Industries", "sector": "Energy" },
+    { "symbol": "TCS", "name": "Tata Consultancy Services", "sector": "IT" },
+    { "symbol": "HDFCBANK", "name": "HDFC Bank", "sector": "Bank" },
+    { "symbol": "INFY", "name": "Infosys", "sector": "IT" },
+    { "symbol": "ICICIBANK", "name": "ICICI Bank", "sector": "Bank" },
+    { "symbol": "SBIN", "name": "State Bank of India", "sector": "Bank" },
+    { "symbol": "BHARTIARTL", "name": "Bharti Airtel", "sector": "Telecom" },
+    { "symbol": "ITC", "name": "ITC", "sector": "FMCG" },
+    { "symbol": "LT", "name": "Larsen & Toubro", "sector": "Capital Goods" },
+    { "symbol": "HINDUNILVR", "name": "Hindustan Unilever", "sector": "FMCG" },
+    { "symbol": "BAJFINANCE", "name": "Bajaj Finance", "sector": "Finance" },
+    { "symbol": "ASIANPAINT", "name": "Asian Paints", "sector": "Paint" },
+    { "symbol": "MARUTI", "name": "Maruti Suzuki", "sector": "Auto" },
+    { "symbol": "SUNPHARMA", "name": "Sun Pharma", "sector": "Pharma" },
+    { "symbol": "ONGC", "name": "ONGC", "sector": "Energy" },
+    { "symbol": "NTPC", "name": "NTPC", "sector": "Power" },
+    { "symbol": "POWERGRID", "name": "Power Grid", "sector": "Power" },
+    { "symbol": "TATASTEEL", "name": "Tata Steel", "sector": "Metal" },
+    { "symbol": "ULTRACEMCO", "name": "UltraTech Cement", "sector": "Cement" },
+    { "symbol": "DLF", "name": "DLF", "sector": "Realty" },
+    { "symbol": "INDIGO", "name": "InterGlobe Aviation", "sector": "Aviation" },
+    { "symbol": "BPCL", "name": "BPCL", "sector": "OMC" },
+    { "symbol": "IOC", "name": "Indian Oil", "sector": "OMC" },
+    { "symbol": "COALINDIA", "name": "Coal India", "sector": "Energy" }
+  ]
+}
