@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b1016">
+  <title>Finance HQ</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="lock" hidden>
+    <form class="lock-card" id="lock-form">
+      <h1>Finance HQ</h1>
+      <p class="muted">Enter your app PIN. This lock only keeps casual eyes off this browser.</p>
+      <label>PIN
+        <input id="pin-input" type="password" inputmode="numeric" autocomplete="off" required>
+      </label>
+      <p id="pin-error" class="small" hidden>That PIN does not match.</p>
+      <button class="btn" type="submit">Unlock</button>
+    </form>
+  </div>
+
+  <div class="app" id="app">
+    <nav class="sidebar" aria-label="Main">
+      <div class="brand">Finance <span>HQ</span></div>
+      <p class="small muted">Personal money desk</p>
+      <div id="side-links"></div>
+    </nav>
+    <main class="main" id="main">
+      <div class="topbar">
+        <div>
+          <div class="brand">Finance <span>HQ</span></div>
+          <div class="small muted" id="asof">Loading market data…</div>
+        </div>
+        <button class="btn secondary no-print" id="lock-now" type="button" hidden>Lock</button>
+      </div>
+      <div id="banners"></div>
+      <div id="view"></div>
+      <p class="disclaimer">Finance HQ is a personal research and planning aid. It is not investment, tax, or trading advice. Scores and paper results can be wrong. Check official sources before you act.</p>
+    </main>
+    <nav class="bottom-nav no-print" id="bottom-nav" aria-label="Main"></nav>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

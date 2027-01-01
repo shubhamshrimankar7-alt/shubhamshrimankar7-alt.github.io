@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "amfi": {
+      "ok": true,
+      "asOf": "2027-01-01T20:25:06+00:00",
+      "detail": "14333 schemes parsed"
+    },
+    "navHistory": {
+      "ok": true,
+      "asOf": "2027-01-01T20:25:18+00:00",
+      "detail": "7/7 funds"
+    },
+    "worldBank": {
+      "ok": true,
+      "asOf": "2027-01-01T20:25:19+00:00",
+      "detail": "Updated on December 02, 2026"
+    },
+    "usdinr": {
+      "ok": true,
+      "asOf": "2026-12-31",
+      "detail": "Frankfurter / ECB"
+    },
+    "mood": {
+      "ok": true,
+      "asOf": "2027-01-01T20:25:19+00:00",
+      "detail": "Risk-On"
+    }
+  },
+  "asOf": "2027-01-01T20:25:19+00:00"
+}

@@ -1,0 +1,20 @@
+# Edit this file on GitHub. Dates use day of month, or YYYY-MM-DD for one-time dates.
+# Reminders stay off until SMTP or Telegram secrets are added. See finance/SETUP.md.
+timezone: Asia/Kolkata
+reminders:
+  - id: sip
+    title: SIP date
+    day: 5
+    note: Check that this month's SIPs went through.
+  - id: emi
+    title: EMI date
+    day: 7
+    note: Confirm the EMI debit.
+  - id: card
+    title: Card bill
+    day: 12
+    note: Pay the card bill before the due date.
+  - id: insurance
+    title: Insurance renewal
+    date: 2027-04-01
+    note: Review health and term cover before renewal.

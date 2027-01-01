@@ -1,0 +1,43 @@
+{
+  "asOf": "2027-01-01T20:25:19+00:00",
+  "label": "Risk-On",
+  "score": 2,
+  "components": [
+    {
+      "name": "Nifty 50 fund trend",
+      "value": "Price above 50-day and 50-day above 200-day",
+      "tilt": "Risk-On"
+    },
+    {
+      "name": "Tracked-fund breadth",
+      "value": "3 up, 4 down",
+      "tilt": "Risk-Off"
+    },
+    {
+      "name": "Brent crude, 3-month change",
+      "value": "4.8%",
+      "tilt": "Neutral"
+    },
+    {
+      "name": "USD/INR, about 3-month change",
+      "value": "-2.9%",
+      "tilt": "Risk-On"
+    },
+    {
+      "name": "India VIX",
+      "value": "Unavailable from a permitted free source",
+      "tilt": "Neutral"
+    },
+    {
+      "name": "FII/DII flows",
+      "value": "Unavailable from a permitted free source",
+      "tilt": "Neutral"
+    },
+    {
+      "name": "Nifty, Bank, Realty index levels",
+      "value": "Exchange index levels are not stored because redistribution terms do not allow it",
+      "tilt": "Neutral"
+    }
+  ],
+  "note": "Mood uses the UTI Nifty 50 Index Fund NAV as a Nifty proxy, tracked-fund breadth, Brent and USD/INR. VIX and FII flows are omitted when no permitted source is available."
+}

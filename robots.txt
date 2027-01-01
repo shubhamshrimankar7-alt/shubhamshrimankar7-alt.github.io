@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /finance/
 
 Sitemap: https://shubhamshrimankar7-alt.github.io/sitemap.xml

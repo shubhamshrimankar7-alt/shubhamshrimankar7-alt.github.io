@@ -1,0 +1,69 @@
+{
+  "asOf": "2027-01-01T20:25:06+00:00",
+  "source": "AMFI NAVAll.txt",
+  "funds": [
+    {
+      "name": "UTI Nifty 50 Index Fund",
+      "category": "Large Cap Index",
+      "schemeCode": "120716",
+      "plan": "Direct Growth",
+      "nav": 178.0366,
+      "navDate": "01-Jan-2027",
+      "amfiName": "UTI Nifty 50 Index Fund Direct Plan Growth"
+    },
+    {
+      "name": "UTI Nifty Next 50 Index Fund",
+      "category": "Large Cap Index",
+      "schemeCode": "143341",
+      "plan": "Direct Growth",
+      "nav": 26.5584,
+      "navDate": "01-Jan-2027",
+      "amfiName": "UTI - Nifty Next 50 Index Fund Direct Plan Growth"
+    },
+    {
+      "name": "Bandhan Small Cap Fund",
+      "category": "Small Cap",
+      "schemeCode": "147946",
+      "plan": "Direct Growth",
+      "nav": 55.452,
+      "navDate": "01-Jan-2027",
+      "amfiName": "BANDHAN Small Cap Fund Direct Plan Growth"
+    },
+    {
+      "name": "Motilal Oswal Midcap Fund",
+      "category": "Mid Cap",
+      "schemeCode": "127042",
+      "plan": "Direct Growth",
+      "nav": 121.8919,
+      "navDate": "01-Jan-2027",
+      "amfiName": "Motilal Oswal Midcap Fund"
+    },
+    {
+      "name": "Parag Parikh Flexi Cap Fund",
+      "category": "Flexi Cap",
+      "schemeCode": "122639",
+      "plan": "Direct Growth",
+      "nav": 95.7307,
+      "navDate": "31-Dec-2026",
+      "amfiName": "Parag Parikh Flexi Cap Fund Direct Plan Growth"
+    },
+    {
+      "name": "Canara Robeco Large Cap Fund",
+      "category": "Large Cap",
+      "schemeCode": "118269",
+      "plan": "Direct Growth",
+      "nav": 76.36,
+      "navDate": "01-Jan-2027",
+      "amfiName": "Canara Robeco Large Cap Fund Direct Plan GROWTH OPTION"
+    },
+    {
+      "name": "Franklin U.S. Opportunities Equity Active FoF",
+      "category": "International FoF",
+      "schemeCode": "118551",
+      "plan": "Direct Growth",
+      "nav": 97.0513,
+      "navDate": "31-Dec-2026",
+      "amfiName": "Franklin U. S. Opportunities Equity Active Fund of Funds Direct Plan Growth"
+    }
+  ]
+}

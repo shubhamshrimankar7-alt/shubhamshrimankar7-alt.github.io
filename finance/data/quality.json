@@ -1,0 +1,16 @@
+{
+  "asOf": "2027-01-01T20:26:22+00:00",
+  "issueCount": 0,
+  "issues": [
+    {
+      "level": "info",
+      "check": "splits",
+      "detail": "Mutual-fund NAVs are already adjusted by the AMC. Stock split and bonus checks run only after a permitted price file is imported in the browser."
+    },
+    {
+      "level": "info",
+      "check": "stock-prices",
+      "detail": "No exchange price file is stored, so stock missing-day and split checks cannot run on the server."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+name: Finance HQ weekly backtest
+
+on:
+  schedule:
+    # Sunday 08:30 IST, and the daily job's data is already in place.
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Re-run backtests and quality checks
+        run: |
+          python3 finance/scripts/backtest.py
+          python3 finance/scripts/quality.py
+      - name: Commit if results changed
+        run: |
+          git config user.name "finance-hq-bot"
+          git config user.email "finance-hq-bot@users.noreply.github.com"
+          git add finance/data/backtests.json finance/data/backtest-history.json finance/data/quality.json
+          if git diff --cached --quiet; then
+            echo "No result changes."
+          else
+            git commit -m "Update Finance HQ backtest results"
+            git push
+          fi
