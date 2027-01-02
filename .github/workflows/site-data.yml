@@ -1,0 +1,49 @@
+name: Site data refresh
+
+on:
+  schedule:
+    # 07:00 IST: global commodities, FX and overnight geopolitical data.
+    - cron: "30 1 * * *"
+    # 16:30 IST on weekdays: after the Indian cash-market close.
+    - cron: "0 11 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-data-refresh
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install yfinance for delayed fundamentals
+        run: pip install yfinance
+      - name: Refresh risk, quant and finance data
+        run: |
+          python3 risk/scripts/update.py
+          python3 risk/scripts/market_panel.py
+          python3 quant/scripts/update.py
+          python3 finance/scripts/update_data.py
+          python3 finance/scripts/update_quotes.py
+          python3 finance/scripts/fetch_news.py
+          python3 finance/scripts/quality.py
+      - name: Commit if data changed
+        run: |
+          git config user.name "site-data-bot"
+          git config user.email "site-data-bot@users.noreply.github.com"
+          git add risk/data quant/data finance/data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Refresh delayed site market and risk data"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi

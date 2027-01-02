@@ -1,0 +1,25 @@
+name: Risk Monitor checks
+
+on:
+  push:
+    paths:
+      - "risk/**"
+      - ".github/workflows/risk-ci.yml"
+  pull_request:
+    paths:
+      - "risk/**"
+      - ".github/workflows/risk-ci.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scoring and syntax checks
+        run: |
+          python3 risk/tests/test_scoring.py
+          python3 -m py_compile risk/scripts/update.py risk/scripts/market_panel.py
+          node --check risk/js/app.js

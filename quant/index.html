@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indian Stock Quant · by Shubham Shrimankar</title>
+  <meta name="description" content="Delayed NSE research desk with a market strip, Nifty scanners, stock scorecards and mutual fund NAVs.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://shubhamshrimankar7-alt.github.io/quant/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="kicker">Research desk · delayed data</p>
+      <h1>Indian Stock Quant<span> · by Shubham Shrimankar</span></h1>
+      <p class="muted" id="updated">Last updated loading…</p>
+    </div>
+    <nav>
+      <a href="../">Portfolio</a>
+      <a href="#scanner">Scanner</a>
+      <a href="#funds">Funds</a>
+    </nav>
+  </header>
+  <main>
+    <p class="note">Market values are delayed end-of-day or delayed vendor prints, not live ticks. Each print shows its source and as-of time in IST. Missing fields stay N/A. Research only, not investment advice.</p>
+    <section class="strip" id="pulse"></section>
+    <section class="card">
+      <h2>Stock X-Ray</h2>
+      <p class="muted">Search a Nifty 50 or Nifty Next 50 name. The static desk scores that stored universe. A ticker outside it stays N/A rather than a guessed score.</p>
+      <form id="search-form">
+        <input id="q" name="q" placeholder="RELIANCE, TCS, HAL…" autocomplete="off">
+        <button type="submit">Open scorecard</button>
+      </form>
+      <div class="chips" id="chips"></div>
+      <div id="xray"></div>
+    </section>
+    <section class="card" id="scanner">
+      <div class="row">
+        <h2>Scanners</h2>
+        <div class="chips">
+          <button type="button" data-universe="nifty50" class="on">Nifty 50</button>
+          <button type="button" data-universe="next50">Nifty Next 50</button>
+        </div>
+      </div>
+      <div id="scan"></div>
+    </section>
+    <section class="card" id="funds">
+      <h2>Mutual fund NAVs</h2>
+      <p class="muted">NAVs come from the AMFI daily file. Search a scheme name or code.</p>
+      <form id="fund-form">
+        <input id="fund-q" placeholder="UTI Nifty, Parag Parikh…" autocomplete="off">
+        <button type="submit">Search funds</button>
+      </form>
+      <div id="fund-results"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Shubham Shrimankar. Research tool for education. Not investment advice.</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

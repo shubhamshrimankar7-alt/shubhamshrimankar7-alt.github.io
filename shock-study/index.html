@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Static GitHub Pages port. Historical study; prices are delayed closes, not live ticks. -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>India Geopolitical Shock Study · by Shubham Shrimankar</title>
+    <meta
+      name="description"
+      content="How Indian markets reacted to major geopolitical shocks: the depth of the fall, the rise in volatility, and the time taken to recover. Research by Shubham Shrimankar."
+    />
+    <meta name="author" content="Shubham Shrimankar" />
+    <meta property="og:title" content="India Geopolitical Shock Study" />
+    <meta
+      property="og:description"
+      content="Event study of Nifty 50, Bank Nifty, India VIX, the rupee, crude, gold and oil stocks around verified geopolitical shocks."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://shubhamshrimankar7-alt.github.io/assets/projects/india-geopolitical-shock-study-desktop.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="India Geopolitical Shock Study" />
+    <meta
+      name="twitter:description"
+      content="How deep Indian markets fell after geopolitical shocks, and how long recovery took."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="top">
+      <a class="brand" href="#top">India Geopolitical Shock Study · by Shubham Shrimankar</a>
+      <nav>
+        <a href="#facts">Did you know?</a>
+        <a href="#conflict">Oil shocks</a>
+        <a href="#timeline">Events</a>
+        <a href="#data">Data</a>
+        <a href="#method">Method</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="kicker">Event study · 2008–2026</p>
+        <h1>How did Indian markets absorb geopolitical shocks?</h1>
+        <p class="lede">Depth of the fall. Time back to the pre-event close. Every figure from a checked print.</p>
+        <div class="hero-stats" id="hero-stats"></div>
+        <p class="asof" id="asof"></p>
+        <div class="hero-actions">
+          <a class="btn" href="data/event-results.csv" download>Download results CSV</a>
+          <a class="btn ghost" href="#facts">See the surprises</a>
+        </div>
+      </section>
+
+      <section id="facts" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Did you know?</p>
+          <h2>Six closes that cut against the headline</h2>
+          <p class="sub">Each card uses a verified close. Open the source for the date.</p>
+        </div>
+        <div class="fact-grid" id="fact-grid"></div>
+      </section>
+
+      <section id="conflict" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Middle East / oil</p>
+          <h2>Shocks and ceasefires, side by side</h2>
+          <p class="sub">Event-day moves in crude, the rupee, Nifty, VIX and oil stocks.</p>
+        </div>
+        <div class="tabs" id="conflict-tabs" role="tablist">
+          <button class="on" data-role="shock" role="tab">Shocks</button>
+          <button data-role="ceasefire" role="tab">Ceasefires</button>
+        </div>
+        <div class="chart-wrap reveal">
+          <svg id="conflict-chart" viewBox="0 0 920 360" role="img" aria-label="Event-day returns for oil-conflict events"></svg>
+        </div>
+        <p class="caption" id="conflict-caption"></p>
+        <div class="chart-legend" id="conflict-legend"></div>
+        <div class="table-scroll reveal">
+          <table class="plain" id="conflict-table"></table>
+        </div>
+      </section>
+
+      <section id="timeline" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Timeline</p>
+          <h2>Pick a shock. Read the path.</h2>
+          <p class="sub">The first session that could trade the news. Base is the close before it.</p>
+        </div>
+        <div class="filters" id="theme-filters"></div>
+        <div class="timeline" id="timeline-rail"></div>
+        <article class="event-card reveal" id="event-card"></article>
+      </section>
+
+      <section id="compare" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Recovery paths</p>
+          <h2>Nifty 50, indexed to 100</h2>
+          <p class="sub">Day 0 is the base close. Day 1 is the first reaction session.</p>
+        </div>
+        <div class="chart-wrap reveal">
+          <svg id="recovery-chart" viewBox="0 0 920 420" role="img" aria-label="Indexed Nifty recovery paths"></svg>
+        </div>
+        <div class="legend" id="path-legend"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Heatmap</p>
+          <h2>Nifty returns from the pre-event close</h2>
+        </div>
+        <div class="table-scroll reveal">
+          <table class="heat" id="heatmap"></table>
+        </div>
+        <p class="caption" id="heat-note"></p>
+      </section>
+
+      <section id="themes" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Themes</p>
+          <h2>Average fall, by type of shock</h2>
+          <p class="sub">Small samples. Russia and US trade are single events.</p>
+        </div>
+        <div class="theme-grid" id="theme-grid"></div>
+      </section>
+
+      <section id="data" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Data Sources &amp; Verification</p>
+          <h2>Where each number came from</h2>
+          <p class="sub">Primary source, cross-check, date range, and the result. As of the dates below.</p>
+        </div>
+        <div class="audit-strip reveal" id="audit-strip"></div>
+        <div class="source-grid" id="source-grid"></div>
+        <details class="fold reveal">
+          <summary>Flagged cross-checks and the 0.5% rule</summary>
+          <div id="flag-body"></div>
+        </details>
+        <details class="fold reveal">
+          <summary>Published closes checked against the study</summary>
+          <div class="table-scroll">
+            <table class="plain" id="spot-table"></table>
+          </div>
+        </details>
+      </section>
+
+      <section class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Caveats</p>
+          <h2>What the close cannot separate</h2>
+        </div>
+        <div class="folds" id="caveats"></div>
+      </section>
+
+      <section id="method" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Methodology</p>
+          <h2>T0, holidays, and the formulas</h2>
+          <p class="sub">Open a rule. The long notes stay closed until you need them.</p>
+        </div>
+        <div class="folds" id="method-body"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built by Shubham Shrimankar</p>
+      <p class="links">
+        <a href="../">Portfolio</a>
+        <a href="https://x.com/realshrimankar">X</a>
+        <a href="https://www.linkedin.com/in/shubham-shrimankar">LinkedIn</a>
+        <a href="https://github.com/shubhamshrimankar7-alt">GitHub</a>
+      </p>
+      <p class="disclaimer">
+        Research and education only. Not investment advice. Past market reactions do not predict the next shock.
+        Prices are historical closes, not executable quotes.
+      </p>
+    </footer>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

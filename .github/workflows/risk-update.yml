@@ -1,0 +1,33 @@
+name: Risk Monitor data update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh risk scores, headlines and markets
+        run: |
+          python3 risk/scripts/update.py
+          python3 risk/scripts/market_panel.py
+      - name: Commit if data changed
+        run: |
+          git config user.name "risk-monitor-bot"
+          git config user.email "risk-monitor-bot@users.noreply.github.com"
+          git add risk/data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Update India Geopolitical Risk Monitor data"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi

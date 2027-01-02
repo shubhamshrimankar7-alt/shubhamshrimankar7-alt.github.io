@@ -25,19 +25,19 @@
     },
     {
       "name": "India VIX",
-      "value": "Unavailable from a permitted free source",
+      "value": "Delayed print is on the macro page when Yahoo Finance returns it",
       "tilt": "Neutral"
     },
     {
       "name": "FII/DII flows",
-      "value": "Unavailable from a permitted free source",
+      "value": "Daily cash-market prints are on the risk calculator when NSE returns them",
       "tilt": "Neutral"
     },
     {
       "name": "Nifty, Bank, Realty index levels",
-      "value": "Exchange index levels are not stored because redistribution terms do not allow it",
+      "value": "Delayed Nifty 50 is on the macro page. Bank Nifty and Nifty Realty are not stored on this desk. Mood still uses the UTI Nifty 50 Index Fund NAV.",
       "tilt": "Neutral"
     }
   ],
-  "note": "Mood uses the UTI Nifty 50 Index Fund NAV as a Nifty proxy, tracked-fund breadth, Brent and USD/INR. VIX and FII flows are omitted when no permitted source is available."
+  "note": "Mood uses the UTI Nifty 50 Index Fund NAV as a Nifty proxy, tracked-fund breadth, Brent and USD/INR. Delayed VIX and FII prints are shown on the macro and risk pages and are not scored here."
 }

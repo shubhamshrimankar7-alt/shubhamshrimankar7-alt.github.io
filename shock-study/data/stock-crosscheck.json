@@ -1,0 +1,11 @@
+{
+  "asOf": "2026-12-29",
+  "rule": "Yahoo Close is split-adjusted, so each NSE close is scaled by the previous session's NSE/Yahoo ratio. Flag if the scaled difference exceeds 0.5%. A ratio change of at least 8% that holds on the next session is recorded as a split, not a flag.",
+  "splitDays": 17,
+  "sessionsRequested": 1619,
+  "sessionsWithBhavcopy": 1619,
+  "closesCompared": 9878,
+  "flagged": 0,
+  "missingBhavcopyDates": [],
+  "flags": []
+}

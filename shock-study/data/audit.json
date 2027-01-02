@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-29",
+  "rowsChecked": 5382,
+  "mismatchesFound": 0,
+  "mismatchesFixed": 3,
+  "fixes": [
+    {
+      "issue": "Missing prints were filled by carrying the previous close forward.",
+      "fix": "A horizon with no print on that NSE session is now N/A. Pahalgam Brent, which had used the 17 Apr 2025 EIA close as the 21 Apr base, is N/A."
+    },
+    {
+      "issue": "The first RBI USD/INR compilation omitted 63 dates before 10 Jul 2018, including February 2009.",
+      "fix": "Those dates were filled from the second RBI compilation and marked in the series file."
+    },
+    {
+      "issue": "Yahoo repeated the previous stock close on 18 Mar 2025, and several MODEFENCE rows had zero volume.",
+      "fix": "Zero-volume Yahoo rows were replaced with the NSE bhavcopy close. The 26 Aug 2024 MODEFENCE row had no NSE print and was removed."
+    }
+  ],
+  "mismatches": [],
+  "note": "Every base close, horizon return, 20-session drawdown, recovery count, theme average and CSV figure was recomputed from the verified daily series. Three data defects found before this pass were fixed, then the tables were recomputed."
+}

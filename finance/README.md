@@ -50,6 +50,7 @@ Only sources that can be fetched without a paid key are used. If a fetch fails, 
 | Fund NAV history | [mfapi.in](https://www.mfapi.in/), which republishes AMFI NAVs | Latest AMFI NAV is written on top when it is newer |
 | Brent, US natural gas, gold | [World Bank Pink Sheet](https://www.worldbank.org/en/research/commodity-markets) | Monthly averages, CC BY 4.0 |
 | USD/INR | [Frankfurter](https://www.frankfurter.app/), ECB reference rates | Daily |
+| Delayed Nifty 50, India VIX, Brent, gold, USD/INR | Yahoo Finance chart prints in `data/quotes.json` | Source and as-of IST on every value. Delayed, not live ticks |
 | News | SEBI RSS, PIB RSS, RBI RSS, Federal Reserve RSS, BBC News RSS | Headline, link, source and time only. BBC items are credited to BBC News and link back |
 | Stock prices, Nifty, Bank Nifty, Realty, India VIX, FII/DII, fundamentals, India 10Y | Not stored | Exchange and vendor terms do not allow this public site to republish those prices. Import a price CSV you are allowed to use. India 10Y had no reachable permitted feed when this was built |
 
@@ -59,7 +60,7 @@ UTI Nifty 50 Index Fund NAV is used as a Nifty proxy for mood and the buy-and-ho
 
 GitHub Actions, on the free public-repo allowance:
 
-- **Daily, weekdays 21:40 IST:** NAVs, macro, mood, news, data-quality checks
+- **Shared site refresh, 07:00 IST daily and 16:30 IST on weekdays:** NAVs, macro, delayed quotes, mood, news, data-quality checks
 - **Weekly, Sunday 08:30 IST:** verdict and strategy backtests, model health
 - **Daily 09:00 IST:** reminders, only after secrets are added
 - **Every push:** calculator and news tests
