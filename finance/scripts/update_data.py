@@ -248,9 +248,9 @@ def build_mood(nav_hist: dict, macro: dict) -> dict:
             tilt = "Neutral"
         components.append({"name": "USD/INR, about 3-month change", "value": f"{fx_chg * 100:.1f}%", "tilt": tilt})
 
-    components.append({"name": "India VIX", "value": "Unavailable from a permitted free source", "tilt": "Neutral"})
-    components.append({"name": "FII/DII flows", "value": "Unavailable from a permitted free source", "tilt": "Neutral"})
-    components.append({"name": "Nifty, Bank, Realty index levels", "value": "Exchange index levels are not stored because redistribution terms do not allow it", "tilt": "Neutral"})
+    components.append({"name": "India VIX", "value": "Delayed print is on the macro page when Yahoo Finance returns it", "tilt": "Neutral"})
+    components.append({"name": "FII/DII flows", "value": "Daily cash-market prints are on the risk calculator when NSE returns them", "tilt": "Neutral"})
+    components.append({"name": "Nifty, Bank, Realty index levels", "value": "Delayed Nifty 50 is on the macro page. Bank Nifty and Nifty Realty are not stored on this desk. Mood still uses the UTI Nifty 50 Index Fund NAV.", "tilt": "Neutral"})
 
     if score >= 2:
         label = "Risk-On"
@@ -366,7 +366,7 @@ def main() -> None:
         "niftyBank": "Bank Nifty is not stored on this desk.",
         "niftyRealty": "Nifty Realty is not stored on this desk.",
         "indiaVix": "Delayed India VIX print is stored in quotes.json from Yahoo Finance, with source and as-of IST.",
-        "fiiDii": "Not stored. No permitted free source was confirmed.",
+        "fiiDii": "Daily FII/DII cash-market prints are on the risk calculator at /risk/, from NSE when that fetch succeeds.",
         "stockPrices": "NSE, BSE, Yahoo and similar feeds do not allow this public site to store and republish prices. Import a CSV you are allowed to use.",
         "fundamentals": "No permitted free fundamentals file was confirmed. The research page leaves those fields blank.",
     }

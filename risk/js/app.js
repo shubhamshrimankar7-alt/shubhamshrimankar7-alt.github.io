@@ -365,7 +365,7 @@
         '<div class="toolbar"><div><p class="kicker">Risk versus market</p><h2 style="font-size:1.8rem">Index and Nifty 50</h2></div><div class="tabs"><button class="chip' + (histState.days === 30 ? " is-on" : "") + '" data-days="30" type="button">30d</button><button class="chip' + (histState.days === 90 ? " is-on" : "") + '" data-days="90" type="button">90d</button></div></div>' +
         lineChart(slice, data.niftyHistory || [], 240) +
         '<div class="muted" style="display:flex;justify-content:space-between;font-size:0.75rem;margin-top:0.4rem"><span>' + esc((slice[0] || {}).day || "") + "</span><span>" + esc((slice[slice.length - 1] || {}).day || "") + "</span></div>" +
-        '<p class="muted" style="font-size:0.75rem">White: India Risk Index (0–100). Cyan: Nifty 50 close, scaled independently.</p>';
+        '<p class="muted" style="font-size:0.75rem">White: India Risk Index, from ' + fmt(Math.min.apply(null, slice.map(function (p) { return p.score; }).filter(function (v) { return v != null; })), 1) + " to " + fmt(Math.max.apply(null, slice.map(function (p) { return p.score; }).filter(function (v) { return v != null; })), 1) + ". Cyan: Nifty 50 close, scaled independently.</p>";
       $("history-chart").querySelectorAll("[data-days]").forEach(function (btn) {
         btn.addEventListener("click", function () {
           histState.days = Number(btn.getAttribute("data-days"));

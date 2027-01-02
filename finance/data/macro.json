@@ -5404,11 +5404,11 @@
   },
   "unavailable": {
     "india10y": "No permitted free daily source was reachable. FRED and OECD endpoints did not respond from the updater.",
-    "nifty": "NSE index levels are not redistributed. The UTI Nifty 50 Index Fund NAV is used as a proxy.",
-    "niftyBank": "Not stored. Exchange terms restrict redistribution.",
-    "niftyRealty": "Not stored. Exchange terms restrict redistribution.",
-    "indiaVix": "Not stored. Exchange terms restrict redistribution.",
-    "fiiDii": "Not stored. No permitted free source was confirmed.",
+    "nifty": "Delayed Nifty 50 print is stored in quotes.json from Yahoo Finance, with source and as-of IST. The UTI Nifty 50 Index Fund NAV remains the mood proxy.",
+    "niftyBank": "Bank Nifty is not stored on this desk.",
+    "niftyRealty": "Nifty Realty is not stored on this desk.",
+    "indiaVix": "Delayed India VIX print is stored in quotes.json from Yahoo Finance, with source and as-of IST.",
+    "fiiDii": "Daily FII/DII cash-market prints are on the risk calculator at /risk/, from NSE when that fetch succeeds.",
     "stockPrices": "NSE, BSE, Yahoo and similar feeds do not allow this public site to store and republish prices. Import a CSV you are allowed to use.",
     "fundamentals": "No permitted free fundamentals file was confirmed. The research page leaves those fields blank."
   },

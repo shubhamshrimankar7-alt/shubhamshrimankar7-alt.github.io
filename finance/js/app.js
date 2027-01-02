@@ -13,6 +13,20 @@ import {
 } from "./calc.js";
 import { affectedNames, tagHeadline } from "./news.js";
 
+function formatIst(value) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return value;
+  return new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Kolkata",
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).format(date) + " IST";
+}
+
 const STORE_KEY = "financehq.v1";
 const CACHE_KEY = "financehq.market.v1";
 const PAPER_START = 500000;
@@ -351,15 +365,19 @@ function whatThisMeans() {
   const bits = [];
   const mood = state.market.mood?.label || "Neutral";
   bits.push(`Market mood is ${mood}.`);
+  const brentQuote = (state.market.quotes?.quotes || []).find((q) => q.id === "brent");
   const brent = state.market.macro?.brent;
-  if (brent?.points?.length > 3) {
+  if (brentQuote?.price != null) bits.push(`Delayed Brent is ${brentQuote.price} (${brentQuote.source || "source N/A"}, as of ${brentQuote.asOf || "N/A"}).`);
+  else if (brent?.points?.length > 3) {
     const ch = (brent.latest / brent.points.at(-4)[1] - 1) * 100;
-    if (ch > 5) bits.push(`Brent crude is up about ${ch.toFixed(1)}% over recent months. That can pressure the rupee, inflation, oil marketers, paints and airlines.`);
-    else if (ch < -5) bits.push(`Brent crude is down about ${Math.abs(ch).toFixed(1)}%. That can ease cost pressure for oil users.`);
-    else bits.push("Brent crude has been fairly steady over recent months.");
+    if (ch > 5) bits.push(`The monthly Brent series is up about ${ch.toFixed(1)}% over recent months. That can pressure the rupee, inflation, oil marketers, paints and airlines.`);
+    else if (ch < -5) bits.push(`The monthly Brent series is down about ${Math.abs(ch).toFixed(1)}%. That can ease cost pressure for oil users.`);
+    else bits.push("The monthly Brent series has been fairly steady over recent months.");
   }
+  const fxQuote = (state.market.quotes?.quotes || []).find((q) => q.id === "usdinr");
   const fx = state.market.macro?.usdinr;
-  if (fx?.latest) bits.push(`USD/INR is ${fx.latest}. A weaker rupee can help exporters and hurt importers.`);
+  if (fxQuote?.price != null) bits.push(`Delayed USD/INR is ${fxQuote.price} (${fxQuote.source || "source N/A"}, as of ${fxQuote.asOf || "N/A"}). A weaker rupee can help exporters and hurt importers.`);
+  else if (fx?.latest) bits.push(`USD/INR is ${fx.latest}. A weaker rupee can help exporters and hurt importers.`);
   bits.push("Rates matter most for banks and realty. This box is a rule-based reading, not a forecast.");
   return bits.join(" ");
 }
@@ -613,8 +631,8 @@ function macroPage() {
   return `<section class="stack">
     <article class="card"><h2>India macro</h2><p>${esc(whatThisMeans())}</p><p>Mood: <a href="#mood">${esc(state.market.mood?.label || "—")}</a></p><p class="small muted">${esc(state.market.quotes?.note || "Delayed prints, not live ticks.")}</p></article>
     <article class="card"><h3>Delayed market prints</h3><div class="grid cards">${delayed.map((q) => `<div><div class="small muted">${esc(q.label)}</div><strong>${q.price ?? "N/A"}</strong><div class="small muted">${esc(q.source || "N/A")} · as of ${esc(q.asOf || "N/A")} · delayed${q.stale ? " · previous print" : ""}</div></div>`).join("") || "<p>No delayed prints stored yet.</p>"}</div></article>
-    ${blocks.map((b) => `<article class="card"><h3>${esc(b.name)}</h3><div class="kpi">${b.latest}</div><p class="small muted">${esc(b.unit)} · ${esc(b.asOf)} · ${esc(b.source)}</p><canvas class="chart" data-series="${esc(b.name)}"></canvas></article>`).join("")}
-    <article class="card"><h3>Still not stored</h3><ul>${Object.entries(macro.unavailable || {}).map(([k, v]) => `<li><strong>${esc(k)}</strong>: ${esc(v)}</li>`).join("")}</ul></article>
+    ${blocks.map((b) => `<article class="card"><h3>${esc(b.name)} history</h3><div class="kpi">${b.latest}</div><p class="small muted">Older series, separate from the delayed print above. ${esc(b.unit)} · ${esc(b.asOf)} · ${esc(b.source)}</p><canvas class="chart" data-series="${esc(b.name)}"></canvas></article>`).join("")}
+    <article class="card"><h3>Still not stored</h3><ul>${Object.entries(macro.unavailable || {}).filter(([k]) => !((k === "nifty" || k === "indiaVix") && (state.market.quotes?.quotes || []).some((q) => q.id === (k === "indiaVix" ? "vix" : k) && q.price != null))).map(([k, v]) => `<li><strong>${esc(k)}</strong>: ${esc(v)}</li>`).join("")}</ul></article>
     <article class="card"><h3>Sector impact</h3><ul>${Object.entries(SECTOR_LINKS).map(([k, v]) => `<li><strong>${esc(k)}</strong>: ${esc(v)}</li>`).join("")}</ul></article>
   </section>`;
 }
@@ -905,7 +923,7 @@ function render() {
   view.innerHTML = (pages[state.route] || homePage)();
   $("#banners").innerHTML = banners();
   const moodAsOf = state.market.mood?.asOf || state.market.status?.asOf;
-  $("#asof").textContent = moodAsOf ? `Market data as of ${moodAsOf}` : "Using last saved market data";
+  $("#asof").textContent = moodAsOf ? `Market data as of ${formatIst(moodAsOf)}` : "Using last saved market data";
   bind();
   paintCharts();
   if (!state.user.tourDone) showTour();

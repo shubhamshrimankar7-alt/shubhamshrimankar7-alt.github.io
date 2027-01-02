@@ -30,9 +30,9 @@
     const rows = scan.rows || [];
     document.getElementById("scan").innerHTML =
       '<p class="muted">' + esc(scan.label || "") + " · " + esc(scan.source || "") + " · delayed</p>" +
-      "<table><thead><tr><th>Symbol</th><th>Name</th><th>Price</th><th>Change</th><th>As of</th></tr></thead><tbody>" +
+      "<table class=\"scan-table\"><thead><tr><th>Symbol</th><th>Name<span class=\"scan-meta muted\">As of</span></th><th>Price<span class=\"scan-meta muted\">Change</span></th><th>Change</th><th>As of</th></tr></thead><tbody>" +
       rows.map(function (r) {
-        return '<tr><td><button type="button" data-symbol="' + esc(r.symbol) + '">' + esc(r.symbol) + "</button></td><td>" + esc(r.name) + "</td><td>" + fmt(r.price, 2) + '</td><td class="' + cls(r.changePct) + '">' + pct(r.changePct) + "</td><td>" + esc(r.asOfIst || "N/A") + "</td></tr>";
+        return '<tr><td><button type="button" data-symbol="' + esc(r.symbol) + '">' + esc(r.symbol) + "</button></td><td>" + esc(r.name) + '<div class="scan-meta muted">' + esc(r.asOfIst || "N/A") + "</div></td><td>" + fmt(r.price, 2) + '<div class="scan-meta ' + cls(r.changePct) + '">' + pct(r.changePct) + "</div></td><td class=\"" + cls(r.changePct) + '">' + pct(r.changePct) + "</td><td>" + esc(r.asOfIst || "N/A") + "</td></tr>";
       }).join("") +
       "</tbody></table>";
     document.querySelectorAll("[data-symbol]").forEach(function (btn) {
@@ -66,6 +66,14 @@
       }).join("");
   }
 
+  function navDateNote(value) {
+    const parsed = Date.parse(String(value || "").replace(/-/g, " "));
+    if (!parsed) return "";
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    return parsed > today.getTime() ? " · date published by AMFI, later than today" : "";
+  }
+
   function searchFunds(query) {
     const q = String(query || "").trim().toLowerCase();
     const box = document.getElementById("fund-results");
@@ -82,7 +90,7 @@
     }
     box.innerHTML = hits.map(function (f) {
       const scored = (state.snap.fundScores || {})[f.code];
-      return '<article class="quote" style="margin-top:8px"><strong>' + esc(f.name) + "</strong><div class=\"muted\">" + esc(f.plan) + " " + esc(f.option) + " · code " + esc(f.code) + '</div><div class="price">' + fmt(f.nav, 4) + '</div><div class="muted">AMFI NAV · ' + esc(f.navDate || "N/A") + "</div>" +
+      return '<article class="quote" style="margin-top:8px"><strong>' + esc(f.name) + "</strong><div class=\"muted\">" + esc(f.plan) + " " + esc(f.option) + " · code " + esc(f.code) + '</div><div class="price">' + fmt(f.nav, 4) + '</div><div class="muted">AMFI NAV · ' + esc(f.navDate || "N/A") + navDateNote(f.navDate) + "</div>" +
         (scored ? "<p>Screen score " + esc(scored.score) + " · 1Y " + (scored.return1y == null ? "N/A" : scored.return1y + "%") + " · drawdown " + esc(scored.maxDrawdown) + "% · " + esc(scored.source) + "</p>" : "<p class=\"muted\">NAV shown. A history score is stored only for the screened Direct Growth set; others stay unscored rather than estimated.</p>") +
         "</article>";
     }).join("");

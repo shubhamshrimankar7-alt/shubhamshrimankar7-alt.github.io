@@ -36,10 +36,16 @@ form { display: flex; gap: 8px; margin: 12px 0; flex-wrap: wrap; }
 input { flex: 1; min-width: 180px; background: #000; color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font: inherit; }
 table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
 th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+.scan-meta { display: none; font-size: 0.75rem; margin-top: 4px; }
 .row { display: flex; justify-content: space-between; gap: 12px; align-items: center; flex-wrap: wrap; }
 .metric { display: grid; grid-template-columns: 1.2fr 1fr 0.7fr; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 0.88rem; }
 footer { padding: 24px 0 40px; }
 @media (max-width: 700px) {
   .metric { grid-template-columns: 1fr; }
-  table { display: block; overflow-x: auto; }
+  .scan-table { width: 100%; table-layout: fixed; }
+  .scan-table th:nth-child(4), .scan-table td:nth-child(4),
+  .scan-table th:nth-child(5), .scan-table td:nth-child(5) { display: none; }
+  .scan-table th:nth-child(1), .scan-table td:nth-child(1) { width: 38%; }
+  .scan-table button { max-width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 4px 8px; font-size: 0.78rem; }
+  .scan-meta { display: block; }
 }
