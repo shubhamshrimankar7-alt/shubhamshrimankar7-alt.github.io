@@ -10,6 +10,7 @@ Research desks on this site:
 - [Indian Stock Quant](https://shubhamshrimankar7-alt.github.io/quant/)
 - [India Geopolitical Shock Study](https://shubhamshrimankar7-alt.github.io/shock-study/)
 - [Paper Trading Desk](https://shubhamshrimankar7-alt.github.io/desk/)
+- [Reports](https://shubhamshrimankar7-alt.github.io/reports/)
 
 GitHub Actions refreshes delayed market and risk data at 07:00 IST every day and at 16:30 IST on weekdays. Values are delayed prints, not live ticks.
 
