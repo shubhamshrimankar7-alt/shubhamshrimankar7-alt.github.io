@@ -1,0 +1,27 @@
+name: Paper Trading Desk checks
+
+on:
+  push:
+    paths:
+      - "desk/**"
+      - ".github/workflows/desk-ci.yml"
+  pull_request:
+    paths:
+      - "desk/**"
+      - ".github/workflows/desk-ci.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Money math and bhavcopy tests
+        run: |
+          node desk/tests/test_math.mjs
+          node desk/tests/test_bhavcopy.mjs
+          node --check desk/js/app.js
+          node --check desk/js/math.js
+          node --check desk/js/bhavcopy.js
