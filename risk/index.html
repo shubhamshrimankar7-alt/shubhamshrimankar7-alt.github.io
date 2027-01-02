@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>India Geopolitical Risk Calculator · by Shubham Shrimankar</title>
+  <meta name="description" content="A daily India geopolitical risk calculator: theatre scores, delayed Indian market prints, and scenario ranges for Nifty, sectors, gold, silver and the rupee.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://shubhamshrimankar7-alt.github.io/risk/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="desk">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-row">
+      <div>
+        <p class="kicker">Research desk · India</p>
+        <h1>India Geopolitical Risk Calculator<span class="byline">· by Shubham Shrimankar</span></h1>
+        <p class="muted" id="updated" style="margin:0.55rem 0 0;font-size:0.82rem">Last updated loading…</p>
+      </div>
+      <nav class="nav" aria-label="Risk desk">
+        <a href="./">Desk</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="brief.html">Daily brief</a>
+        <a href="methodology.html">Methodology</a>
+        <a href="sources.html">Sources</a>
+        <a href="../">Portfolio</a>
+      </nav>
+    </div>
+    <div class="shell"><div class="hairline"></div></div>
+  </header>
+  <main id="main">
+    <div class="shell"><section class="card pad" id="snapshot"><p class="muted">Loading today's risk snapshot…</p></section></div>
+    <div class="shell" style="margin-top:1rem"><section class="card pad" id="takeaway"><p class="muted">Loading takeaway…</p></section></div>
+    <section class="shell" style="margin-top:1.4rem">
+      <p class="kicker">India market panel</p>
+      <h2 style="font-size:2rem">Delayed market prints</h2>
+      <p class="muted">Every value shows its source and as-of time in IST. These are delayed prints, not live ticks.</p>
+      <div class="markets" id="market-panel" style="margin-top:0.9rem"></div>
+      <div class="card pad" id="fii-panel" style="margin-top:0.9rem"></div>
+      <div class="card pad" id="market-chart" style="margin-top:0.9rem"></div>
+    </section>
+    <section class="shell" style="margin-top:1.4rem">
+      <p class="kicker">Scenario tool</p>
+      <h2 style="font-size:2rem">Geopolitical risk calculator</h2>
+      <p class="muted">Educational estimate, not investment advice. Ranges come from Shock Study history and simple regressions, not a forecast.</p>
+      <div class="card pad" id="calculator" style="margin-top:0.9rem"></div>
+    </section>
+    <section class="shell grid-2" style="margin-top:1.15rem">
+      <div class="card pad" id="index-card"><p class="muted">Loading index…</p></div>
+      <div class="card pad" id="drivers"><p class="muted">Loading drivers…</p></div>
+    </section>
+    <div class="shell headlines two" id="ticker" style="margin-top:1.4rem"></div>
+    <section class="shell" style="margin-top:1.8rem">
+      <p class="kicker">Verified snapshots</p>
+      <h2 style="font-size:2rem">Did you know?</h2>
+      <div class="facts" id="facts" style="margin-top:0.9rem"></div>
+    </section>
+    <section class="shell" style="margin-top:1.8rem">
+      <div class="toolbar">
+        <div>
+          <p class="kicker">Seven theatres</p>
+          <h2 style="font-size:2rem">Where the heat sits</h2>
+        </div>
+        <a href="methodology.html" style="color:var(--accent);font-size:0.9rem">Formula</a>
+      </div>
+      <div class="card pad" id="heat-bars" style="margin:0.9rem 0"></div>
+      <div class="theme-grid" id="theme-grid"></div>
+    </section>
+    <section class="shell" style="margin-top:1.8rem">
+      <div class="card pad" id="history-chart"></div>
+      <div class="card pad" id="theme-chart" style="margin-top:0.9rem"></div>
+    </section>
+    <section class="shell" style="margin-top:1.8rem">
+      <div class="toolbar">
+        <div>
+          <p class="kicker">Delayed tape</p>
+          <h2 style="font-size:2rem">Linked markets</h2>
+        </div>
+        <a href="sources.html" style="color:var(--accent);font-size:0.9rem">Sources</a>
+      </div>
+      <div class="markets" id="markets" style="margin-top:0.9rem"></div>
+    </section>
+    <section class="shell grid-2" style="margin-top:1.8rem">
+      <div class="card pad" id="brief"></div>
+      <div class="card pad" id="timeline"></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell">
+      <div class="hairline"></div>
+      <p class="muted" style="max-width:46rem;line-height:1.55">Research only. Scores show co-movement, not causation, and they are not investment advice. Quotes are delayed. A missing print stays N/A.</p>
+      <p>Built by Shubham Shrimankar · <a href="../">Portfolio</a></p>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

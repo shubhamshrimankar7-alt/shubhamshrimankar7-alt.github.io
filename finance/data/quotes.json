@@ -1,0 +1,67 @@
+{
+  "updatedAt": "2027-01-02T09:50:22+00:00",
+  "note": "Delayed end-of-day or delayed vendor prints, not live ticks. A failed fetch keeps the last good print.",
+  "quotes": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "yahoo": "^NSEI",
+      "unit": "index points",
+      "price": 25275.5,
+      "changePct": -0.136,
+      "asOf": "01 Jan 2027, 15:41 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    },
+    {
+      "id": "vix",
+      "label": "India VIX",
+      "yahoo": "^INDIAVIX",
+      "unit": "index points",
+      "price": 13.365,
+      "changePct": -0.1681,
+      "asOf": "01 Jan 2027, 15:44 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "yahoo": "BZ=F",
+      "unit": "USD/bbl",
+      "price": 90.26,
+      "changePct": 0.1220188574597886,
+      "asOf": "01 Jan 2027, 03:29 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    },
+    {
+      "id": "gold",
+      "label": "Gold",
+      "yahoo": "GC=F",
+      "unit": "USD/troy oz",
+      "price": 3588.9,
+      "changePct": -0.3941050761843918,
+      "asOf": "01 Jan 2027, 03:29 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "yahoo": "INR=X",
+      "unit": "INR per USD",
+      "price": 93.55,
+      "changePct": -0.0321,
+      "asOf": "02 Jan 2027, 09:00 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    }
+  ],
+  "notes": []
+}

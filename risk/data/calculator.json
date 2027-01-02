@@ -1,0 +1,361 @@
+{
+  "generatedAt": "2027-01-02T10:04:42+00:00",
+  "method": "Event-type ranges come from Shock Study event-day returns. Extra oil and USD/INR sliders use simple daily-return betas from about one year of Yahoo Finance closes. FII outflow uses a labelled rule of thumb only when FII history is too short for a regression: each Rs 1,000 crore of FII net selling is shown as a 0.10 to 0.30 percent Nifty range, not a fitted coefficient.",
+  "disclaimer": "Educational estimate, not investment advice.",
+  "shock": {
+    "ok": true,
+    "source": "India Geopolitical Shock Study event-results.csv",
+    "events": 25,
+    "note": "Ranges are the 25th percentile, median and 75th percentile of event-day returns in the Shock Study. Small samples, especially China, Russia and US trade.",
+    "themes": {
+      "Pakistan/terror": {
+        "nifty": {
+          "n": 8,
+          "bear": -0.64,
+          "base": -0.15,
+          "bull": 0.15
+        },
+        "banknifty": {
+          "n": 8,
+          "bear": -1.06,
+          "base": 0.29,
+          "bull": 0.56
+        },
+        "vix": {
+          "n": 8,
+          "bear": 0.3,
+          "base": 2.33,
+          "bull": 9.76
+        },
+        "usdinr": {
+          "n": 8,
+          "bear": -0.01,
+          "base": 0.05,
+          "bull": 0.25
+        },
+        "brent": {
+          "n": 7,
+          "bear": -3.12,
+          "base": 0.77,
+          "bull": 1.44
+        },
+        "goldinr": {
+          "n": 8,
+          "bear": -0.05,
+          "base": 0.4,
+          "bull": 0.67
+        },
+        "defence": {
+          "n": 13,
+          "bear": -1.48,
+          "base": -0.46,
+          "bull": 0.18
+        },
+        "omc": {
+          "n": 24,
+          "bear": -1.24,
+          "base": 0.1,
+          "bull": 0.79
+        },
+        "upstream": {
+          "n": 8,
+          "bear": -0.93,
+          "base": -0.7,
+          "bull": 0.05
+        }
+      },
+      "China": {
+        "nifty": {
+          "n": 2,
+          "bear": -0.24,
+          "base": 0.18,
+          "bull": 0.6
+        },
+        "banknifty": {
+          "n": 2,
+          "bear": -0.56,
+          "base": 0.27,
+          "bull": 1.1
+        },
+        "vix": {
+          "n": 2,
+          "bear": 2.95,
+          "base": 4.7,
+          "bull": 6.46
+        },
+        "usdinr": {
+          "n": 2,
+          "bear": -0.29,
+          "base": -0.24,
+          "bull": -0.18
+        },
+        "brent": {
+          "n": 2,
+          "bear": 3.64,
+          "base": 3.96,
+          "bull": 4.28
+        },
+        "goldinr": {
+          "n": 2,
+          "bear": -0.63,
+          "base": -0.36,
+          "bull": -0.08
+        },
+        "defence": {
+          "n": 3,
+          "bear": -1.65,
+          "base": -0.42,
+          "bull": 3.93
+        },
+        "omc": {
+          "n": 6,
+          "bear": -1.47,
+          "base": -0.77,
+          "bull": 1.04
+        },
+        "upstream": {
+          "n": 2,
+          "bear": 0.11,
+          "base": 0.47,
+          "bull": 0.82
+        }
+      },
+      "Russia": {
+        "nifty": {
+          "n": 1,
+          "bear": -4.78,
+          "base": -4.78,
+          "bull": -4.78
+        },
+        "banknifty": {
+          "n": 1,
+          "bear": -5.79,
+          "base": -5.79,
+          "bull": -5.79
+        },
+        "vix": {
+          "n": 1,
+          "bear": 30.31,
+          "base": 30.31,
+          "bull": 30.31
+        },
+        "usdinr": {
+          "n": 1,
+          "bear": 0.85,
+          "base": 0.85,
+          "bull": 0.85
+        },
+        "brent": {
+          "n": 1,
+          "bear": 2.01,
+          "base": 2.01,
+          "bull": 2.01
+        },
+        "goldinr": {
+          "n": 1,
+          "bear": 1.69,
+          "base": 1.69,
+          "bull": 1.69
+        },
+        "defence": {
+          "n": 2,
+          "bear": -4.85,
+          "base": -4.1,
+          "bull": -3.34
+        },
+        "omc": {
+          "n": 3,
+          "bear": -6.42,
+          "base": -6.1,
+          "bull": -6.06
+        },
+        "upstream": {
+          "n": 1,
+          "bear": -2.55,
+          "base": -2.55,
+          "bull": -2.55
+        }
+      },
+      "Middle East/oil": {
+        "nifty": {
+          "n": 13,
+          "bear": -1.04,
+          "base": -0.59,
+          "bull": 0.29
+        },
+        "banknifty": {
+          "n": 13,
+          "bear": -1.07,
+          "base": -0.77,
+          "bull": 0.57
+        },
+        "vix": {
+          "n": 13,
+          "bear": 0.87,
+          "base": 4.29,
+          "bull": 8.11
+        },
+        "usdinr": {
+          "n": 13,
+          "bear": -0.1,
+          "base": 0.06,
+          "bull": 0.22
+        },
+        "brent": {
+          "n": 13,
+          "bear": -2.92,
+          "base": -0.4,
+          "bull": 3.01
+        },
+        "goldinr": {
+          "n": 13,
+          "bear": -0.25,
+          "base": 0.5,
+          "bull": 1.53
+        },
+        "defence": {
+          "n": 26,
+          "bear": -0.98,
+          "base": 0.08,
+          "bull": 1.22
+        },
+        "omc": {
+          "n": 39,
+          "bear": -2.82,
+          "base": -1.85,
+          "bull": 0.54
+        },
+        "upstream": {
+          "n": 13,
+          "bear": -0.04,
+          "base": 0.14,
+          "bull": 0.89
+        }
+      },
+      "US trade": {
+        "nifty": {
+          "n": 1,
+          "bear": -0.35,
+          "base": -0.35,
+          "bull": -0.35
+        },
+        "banknifty": {
+          "n": 1,
+          "bear": -0.34,
+          "base": -0.34,
+          "bull": -0.34
+        },
+        "vix": {
+          "n": 1,
+          "bear": 2.94,
+          "base": 2.94,
+          "bull": 2.94
+        },
+        "usdinr": {
+          "n": 1,
+          "bear": 0.32,
+          "base": 0.32,
+          "bull": 0.32
+        },
+        "brent": {
+          "n": 1,
+          "bear": -0.74,
+          "base": -0.74,
+          "bull": -0.74
+        },
+        "goldinr": {
+          "n": 1,
+          "bear": 0.25,
+          "base": 0.25,
+          "bull": 0.25
+        },
+        "defence": {
+          "n": 2,
+          "bear": -0.72,
+          "base": -0.56,
+          "bull": -0.4
+        },
+        "omc": {
+          "n": 3,
+          "bear": -2.3,
+          "base": -2.29,
+          "bull": -2.06
+        },
+        "upstream": {
+          "n": 1,
+          "bear": -0.34,
+          "base": -0.34,
+          "bull": -0.34
+        }
+      }
+    }
+  },
+  "regressions": {
+    "nifty": {
+      "brentBeta": -0.065,
+      "fxBeta": -0.602,
+      "niftyBeta": null,
+      "sampleDays": 236
+    },
+    "it": {
+      "brentBeta": -0.018,
+      "fxBeta": -0.743,
+      "niftyBeta": 0.749,
+      "sampleDays": 236
+    },
+    "metals": {
+      "brentBeta": -0.035,
+      "fxBeta": -0.293,
+      "niftyBeta": 0.961,
+      "sampleDays": 236
+    },
+    "aviation": {
+      "brentBeta": -0.24,
+      "fxBeta": -1.777,
+      "niftyBeta": 1.634,
+      "sampleDays": 237
+    },
+    "paints": {
+      "brentBeta": -0.112,
+      "fxBeta": -0.754,
+      "niftyBeta": 0.986,
+      "sampleDays": 237
+    },
+    "omc": {
+      "brentBeta": -0.143,
+      "fxBeta": -0.866,
+      "niftyBeta": 1.121,
+      "sampleDays": 237
+    },
+    "defence": {
+      "brentBeta": -0.011,
+      "fxBeta": -0.578,
+      "niftyBeta": 0.851,
+      "sampleDays": 237
+    },
+    "upstream": {
+      "brentBeta": 0.04,
+      "fxBeta": 0.534,
+      "niftyBeta": -0.024,
+      "sampleDays": 237
+    },
+    "gold": {
+      "brentBeta": -0.103,
+      "fxBeta": -0.974,
+      "niftyBeta": 0.36,
+      "sampleDays": 250
+    },
+    "silver": {
+      "brentBeta": -0.185,
+      "fxBeta": -1.288,
+      "niftyBeta": 0.498,
+      "sampleDays": 250
+    }
+  },
+  "fiiRule": {
+    "perThousandCroreBear": -0.3,
+    "perThousandCroreBase": -0.18,
+    "perThousandCroreBull": -0.1,
+    "basis": "Rule of thumb, not a regression. Stored FII history is still short."
+  }
+}

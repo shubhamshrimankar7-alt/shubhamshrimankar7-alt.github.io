@@ -1,9 +1,6 @@
 name: Finance HQ daily update
 
 on:
-  schedule:
-    # 21:40 IST on weekdays, after the cash market close and the usual AMFI NAV window.
-    - cron: "10 16 * * 1-5"
   workflow_dispatch:
 
 permissions:

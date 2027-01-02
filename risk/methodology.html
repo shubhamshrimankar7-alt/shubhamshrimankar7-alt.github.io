@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodology · India Geopolitical Risk Monitor</title>
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="methodology">
+  <header class="site-header">
+    <div class="shell header-row">
+      <div>
+        <p class="kicker">Research desk · India</p>
+        <h1>India Geopolitical Risk Monitor<span class="byline">· by Shubham Shrimankar</span></h1>
+      </div>
+      <nav class="nav" aria-label="Risk desk">
+        <a href="./">Desk</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="brief.html">Daily brief</a>
+        <a href="methodology.html">Methodology</a>
+        <a href="sources.html">Sources</a>
+        <a href="../">Portfolio</a>
+      </nav>
+    </div>
+    <div class="shell"><div class="hairline"></div></div>
+  </header>
+  <main class="shell">
+    <p class="kicker">Transparent scoring</p>
+    <h2 style="font-size:2.4rem">Methodology</h2>
+    <p class="muted">Four inputs. Fixed weights. Missing inputs stay N/A.</p>
+    <div class="facts" style="margin-top:1rem">
+      <article class="card pad"><p class="kicker">Volume</p><div class="fact-value">30%</div><p>clamp(50 × ratio)</p><p class="muted">Calm &lt; 0.90× · Watch to 1.40× · Alert above</p></article>
+      <article class="card pad"><p class="kicker">Tone</p><div class="fact-value">25%</div><p>clamp(((2 − tone) / 10) × 100)</p><p class="muted">Calm &gt; −1 · Watch to −4 · Alert below</p></article>
+      <article class="card pad"><p class="kicker">Conflict</p><div class="fact-value">30%</div><p>0.7 × clamp(share × 100) + 0.3 × clamp((−Goldstein / 10) × 100)</p><p class="muted">Calm &lt; 15% · Watch to 35% · Alert above</p></article>
+      <article class="card pad"><p class="kicker">Momentum</p><div class="fact-value">15%</div><p>clamp(50 × 7d / prior 7d)</p><p class="muted">Calm &lt; 1.05× · Watch to 1.35× · Alert above</p></article>
+    </div>
+    <section class="card pad" style="margin-top:1rem">
+      <p class="kicker">Bands</p>
+      <p><span class="band-calm">0–30 Calm</span> · <span class="band-watch">30–60 Elevated / Watch</span> · <span class="band-alert">60+ High Alert</span></p>
+      <p class="muted">Theme score = weighted average of available components. Missing weights are renormalised.</p>
+    </section>
+    <section class="card pad" style="margin-top:1rem">
+      <p class="kicker">India Risk Index</p>
+      <h2>Theme weights</h2>
+      <p>China (LAC border) 22%</p>
+      <p>Pakistan (Kashmir &amp; terrorism) 20%</p>
+      <p>Middle East: Iran / Israel / Gulf oil 16%</p>
+      <p>USA (trade &amp; tariffs) 12%</p>
+      <p>Indo-Pacific (sea lanes) 12%</p>
+      <p>Neighbourhood watch 10%</p>
+      <p>Russia (oil &amp; defence) 8%</p>
+      <p class="muted">Neighbourhood country rows use the same four inputs. A country stays N/A below 20 matched events. Those rows explain the Neighbourhood score and do not change its 10% weight.</p>
+      <p class="muted">US–Iran–Israel is scored on its own, but its events already sit inside the Middle East 16% weight and are not added again.</p>
+    </section>
+    <section class="card pad" style="margin-top:1rem">
+      <p class="kicker">Classification</p>
+      <h2>What enters a theme</h2>
+      <p class="muted">India-linked event, then actor country or keyword match.</p>
+      <p>China actors CHN. Keywords: china, chinese, beijing, lac, ladakh, arunachal, galwan, doklam, pla, tibet.</p>
+      <p>Pakistan actors PAK. Keywords: pakistan, kashmir, terror, militant, lashkar, jaish, line of control.</p>
+      <p>Middle East actors IRN, IRQ, ISR, SAU, ARE, QAT, KWT, OMN, YEM, JOR, LBN, SYR, BHR, EGY. Keywords: hormuz, red sea, houthi, iran, israel, gaza, saudi, opec, tanker, suez, yemen.</p>
+      <p>USA actors USA. Keywords: tariff, sanction, trade deal, ustr, washington, export control, white house.</p>
+      <p>Russia actors RUS. Keywords: russia, moscow, kremlin, s-400, rosneft, urals.</p>
+      <p>Indo-Pacific actors AUS, JPN, PHL, VNM, IDN, MYS, SGP, TWN, KOR, NZL, THA. Keywords: quad, south china sea, indo-pacific, malacca, indian ocean, asean, aukus.</p>
+      <p>Neighbourhood actors BGD, NPL, LKA, MDV, MMR, BTN, AFG.</p>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell"><p class="muted">Research only. Not investment advice.</p></div></footer>
+</body>
+</html>

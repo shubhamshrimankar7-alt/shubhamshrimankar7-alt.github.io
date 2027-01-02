@@ -1,0 +1,28 @@
+name: Quant checks
+
+on:
+  push:
+    paths:
+      - "quant/**"
+      - ".github/workflows/quant-ci.yml"
+  pull_request:
+    paths:
+      - "quant/**"
+      - ".github/workflows/quant-ci.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Syntax checks
+        run: |
+          python3 -m py_compile quant/scripts/update.py finance/scripts/update_quotes.py
+          node --check quant/js/app.js
+          node --check shock-study/js/app.js

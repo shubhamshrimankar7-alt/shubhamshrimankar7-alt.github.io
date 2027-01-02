@@ -4,6 +4,15 @@ Static personal portfolio for Shubham Shrimankar: Business, Financial, and Geopo
 
 Live site: [https://shubhamshrimankar7-alt.github.io](https://shubhamshrimankar7-alt.github.io)
 
+Research desks on this site:
+
+- [India Geopolitical Risk Calculator](https://shubhamshrimankar7-alt.github.io/risk/) — theatre scores, delayed Indian market prints, and scenario ranges.
+- [Indian Stock Quant](https://shubhamshrimankar7-alt.github.io/quant/)
+- [India Geopolitical Shock Study](https://shubhamshrimankar7-alt.github.io/shock-study/)
+- [Paper Trading Desk](https://shubhamshrimankar7-alt.github.io/desk/)
+
+GitHub Actions refreshes delayed market and risk data at 07:00 IST every day and at 16:30 IST on weekdays. Values are delayed prints, not live ticks.
+
 GitHub Pages publishes the files at the repository root from the `main` branch. There is no build step.
 
 ## Local preview

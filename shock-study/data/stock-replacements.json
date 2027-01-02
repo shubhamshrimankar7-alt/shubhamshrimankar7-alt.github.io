@@ -1,0 +1,173 @@
+{
+  "rule": "A Yahoo stock row with zero volume is replaced by the NSE bhavcopy close, scaled by the nearest positive-volume NSE/Yahoo ratio. If NSE has no print, the row is removed.",
+  "replaced": [
+    {
+      "date": "2025-03-18",
+      "symbol": "HAL",
+      "yahooClose": 3579.9499,
+      "nseClose": 3579.95,
+      "scaledClose": 3579.9499,
+      "ratio": 1.0
+    },
+    {
+      "date": "2026-01-15",
+      "symbol": "HAL",
+      "yahooClose": 4461.3999,
+      "nseClose": 4461.4,
+      "scaledClose": 4461.3999,
+      "ratio": 1.0
+    },
+    {
+      "date": "2025-03-18",
+      "symbol": "BEL",
+      "yahooClose": 285.31,
+      "nseClose": 285.31,
+      "scaledClose": 285.31,
+      "ratio": 1.0
+    },
+    {
+      "date": "2026-01-15",
+      "symbol": "BEL",
+      "yahooClose": 417.6,
+      "nseClose": 417.6,
+      "scaledClose": 417.6,
+      "ratio": 1.0
+    },
+    {
+      "date": "2025-03-18",
+      "symbol": "IOC",
+      "yahooClose": 125.15,
+      "nseClose": 125.15,
+      "scaledClose": 125.15,
+      "ratio": 1.0
+    },
+    {
+      "date": "2026-01-15",
+      "symbol": "IOC",
+      "yahooClose": 159.16,
+      "nseClose": 159.16,
+      "scaledClose": 159.16,
+      "ratio": 1.0
+    },
+    {
+      "date": "2025-03-18",
+      "symbol": "BPCL",
+      "yahooClose": 262.18,
+      "nseClose": 262.18,
+      "scaledClose": 262.18,
+      "ratio": 1.0
+    },
+    {
+      "date": "2026-01-15",
+      "symbol": "BPCL",
+      "yahooClose": 356.9,
+      "nseClose": 356.9,
+      "scaledClose": 356.9,
+      "ratio": 1.0
+    },
+    {
+      "date": "2025-03-18",
+      "symbol": "HINDPETRO",
+      "yahooClose": 324.0,
+      "nseClose": 324.0,
+      "scaledClose": 324.0,
+      "ratio": 1.0
+    },
+    {
+      "date": "2026-01-15",
+      "symbol": "HINDPETRO",
+      "yahooClose": 440.15,
+      "nseClose": 440.15,
+      "scaledClose": 440.15,
+      "ratio": 1.0
+    },
+    {
+      "date": "2025-03-18",
+      "symbol": "ONGC",
+      "yahooClose": 232.12,
+      "nseClose": 232.12,
+      "scaledClose": 232.12,
+      "ratio": 1.0
+    },
+    {
+      "date": "2026-01-15",
+      "symbol": "ONGC",
+      "yahooClose": 248.23,
+      "nseClose": 248.23,
+      "scaledClose": 248.23,
+      "ratio": 1.0
+    },
+    {
+      "date": "2024-08-27",
+      "symbol": "MODEFENCE",
+      "yahooClose": 77.04,
+      "nseClose": 77.04,
+      "scaledClose": 77.04,
+      "ratio": 1.0
+    },
+    {
+      "date": "2024-08-28",
+      "symbol": "MODEFENCE",
+      "yahooClose": 76.86,
+      "nseClose": 76.86,
+      "scaledClose": 76.86,
+      "ratio": 1.0
+    },
+    {
+      "date": "2024-08-29",
+      "symbol": "MODEFENCE",
+      "yahooClose": 75.23,
+      "nseClose": 75.23,
+      "scaledClose": 75.23,
+      "ratio": 1.0
+    },
+    {
+      "date": "2024-08-30",
+      "symbol": "MODEFENCE",
+      "yahooClose": 76.24,
+      "nseClose": 76.24,
+      "scaledClose": 76.24,
+      "ratio": 1.0
+    },
+    {
+      "date": "2024-11-01",
+      "symbol": "MODEFENCE",
+      "yahooClose": 69.77,
+      "nseClose": 69.77,
+      "scaledClose": 69.77,
+      "ratio": 1.0
+    },
+    {
+      "date": "2025-03-18",
+      "symbol": "MODEFENCE",
+      "yahooClose": 63.4,
+      "nseClose": 63.4,
+      "scaledClose": 63.4,
+      "ratio": 1.0
+    },
+    {
+      "date": "2025-12-19",
+      "symbol": "MODEFENCE",
+      "yahooClose": 82.56,
+      "nseClose": 82.56,
+      "scaledClose": 82.56,
+      "ratio": 1.0
+    },
+    {
+      "date": "2026-01-15",
+      "symbol": "MODEFENCE",
+      "yahooClose": 86.02,
+      "nseClose": 86.02,
+      "scaledClose": 86.02,
+      "ratio": 1.0
+    }
+  ],
+  "removed": [
+    {
+      "date": "2024-08-26",
+      "symbol": "MODEFENCE",
+      "yahooClose": 77.3037,
+      "reason": "Yahoo volume 0 and no NSE bhavcopy print"
+    }
+  ]
+}

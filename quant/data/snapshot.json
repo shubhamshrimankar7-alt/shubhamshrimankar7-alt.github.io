@@ -1,0 +1,2069 @@
+{
+  "updatedAt": "2027-01-02T09:56:18+00:00",
+  "updatedAtIst": "02 Jan 2027, 15:26 IST",
+  "delayedNote": "All market values are delayed end-of-day or delayed vendor prints, not live ticks.",
+  "pulse": [
+    {
+      "id": "nifty50",
+      "name": "Nifty 50",
+      "exchange": "NSE",
+      "yahoo": "^NSEI",
+      "price": 25275.5,
+      "changePct": -0.136,
+      "asOf": "2027-01-01T10:11:11+00:00",
+      "asOfIst": "01 Jan 2027, 15:41 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    },
+    {
+      "id": "sensex",
+      "name": "Sensex",
+      "exchange": "BSE",
+      "yahoo": "^BSESN",
+      "price": 82228.83,
+      "changePct": -0.025,
+      "asOf": "2027-01-01T10:12:20+00:00",
+      "asOfIst": "01 Jan 2027, 15:42 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    },
+    {
+      "id": "next50",
+      "name": "Nifty Next 50",
+      "exchange": "NSE",
+      "yahoo": "^NSMIDCP",
+      "price": 71401.9,
+      "changePct": -0.258,
+      "asOf": "2027-01-01T10:11:12+00:00",
+      "asOfIst": "01 Jan 2027, 15:41 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    },
+    {
+      "id": "banknifty",
+      "name": "Bank Nifty",
+      "exchange": "NSE",
+      "yahoo": "^NSEBANK",
+      "price": 62838.0,
+      "changePct": -0.193,
+      "asOf": "2027-01-01T10:11:12+00:00",
+      "asOfIst": "01 Jan 2027, 15:41 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    },
+    {
+      "id": "vix",
+      "name": "India VIX",
+      "exchange": "NSE",
+      "yahoo": "^INDIAVIX",
+      "price": 13.365,
+      "changePct": -0.1681,
+      "asOf": "2027-01-01T10:14:47+00:00",
+      "asOfIst": "01 Jan 2027, 15:44 IST",
+      "source": "Yahoo Finance",
+      "delayed": true,
+      "note": "Delayed end-of-day or delayed vendor print, not a live tick."
+    }
+  ],
+  "scans": {
+    "nifty50": {
+      "label": "Nifty 50",
+      "rows": [
+        {
+          "symbol": "ADANIENT",
+          "name": "Adani Enterprises",
+          "price": 2237.0,
+          "changePct": -0.511,
+          "volume": 914912,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ADANIPORTS",
+          "name": "Adani Ports",
+          "price": 1817.9,
+          "changePct": -2.158,
+          "volume": 1081416,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "name": "Apollo Hospitals",
+          "price": 9628.5,
+          "changePct": 0.109,
+          "volume": 65214,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ASIANPAINT",
+          "name": "Asian Paints",
+          "price": 2451.0,
+          "changePct": -0.004,
+          "volume": 204635,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "AXISBANK",
+          "name": "Axis Bank",
+          "price": 1423.2,
+          "changePct": 1.534,
+          "volume": 3135869,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "name": "Bajaj Auto",
+          "price": 10845.0,
+          "changePct": 0.046,
+          "volume": 284164,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "name": "Bajaj Finance",
+          "price": 1102.0,
+          "changePct": -0.19,
+          "volume": 2410272,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BAJAJFINSV",
+          "name": "Bajaj Finserv",
+          "price": 1804.9,
+          "changePct": -0.977,
+          "volume": 205999,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BEL",
+          "name": "Bharat Electronics",
+          "price": 404.75,
+          "changePct": -0.381,
+          "volume": 3606430,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "name": "Bharti Airtel",
+          "price": 1963.1,
+          "changePct": 0.056,
+          "volume": 1786336,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BSE",
+          "name": "BSE",
+          "price": 4170.0,
+          "changePct": 0.484,
+          "volume": 2274637,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "CIPLA",
+          "name": "Cipla",
+          "price": 1482.1,
+          "changePct": -1.737,
+          "volume": 786091,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "COALINDIA",
+          "name": "Coal India",
+          "price": 390.0,
+          "changePct": 0.775,
+          "volume": 5695406,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "DRREDDY",
+          "name": "Dr Reddy's Labs",
+          "price": 1313.8,
+          "changePct": -0.076,
+          "volume": 1032559,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "EICHERMOT",
+          "name": "Eicher Motors",
+          "price": 8846.0,
+          "changePct": 4.248,
+          "volume": 1198352,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ETERNAL",
+          "name": "Eternal",
+          "price": 417.95,
+          "changePct": 0.228,
+          "volume": 13830182,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "GRASIM",
+          "name": "Grasim",
+          "price": 3132.0,
+          "changePct": 0.378,
+          "volume": 346765,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HCLTECH",
+          "name": "HCL Technologies",
+          "price": 1418.0,
+          "changePct": -1.15,
+          "volume": 1238728,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HDFCBANK",
+          "name": "HDFC Bank",
+          "price": 842.5,
+          "changePct": -0.637,
+          "volume": 6434017,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HDFCLIFE",
+          "name": "HDFC Life",
+          "price": 575.0,
+          "changePct": -1.177,
+          "volume": 1246290,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HINDALCO",
+          "name": "Hindalco",
+          "price": 906.0,
+          "changePct": -0.325,
+          "volume": 1995971,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HINDUNILVR",
+          "name": "Hindustan Unilever",
+          "price": 2134.8,
+          "changePct": 0.603,
+          "volume": 963458,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ICICIBANK",
+          "name": "ICICI Bank",
+          "price": 1627.4,
+          "changePct": 0.222,
+          "volume": 5015224,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "INDIGO",
+          "name": "InterGlobe Aviation",
+          "price": 5300.0,
+          "changePct": -1.578,
+          "volume": 395560,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "INFY",
+          "name": "Infosys",
+          "price": 1074.0,
+          "changePct": -1.141,
+          "volume": 4048294,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ITC",
+          "name": "ITC",
+          "price": 297.25,
+          "changePct": 0.321,
+          "volume": 6530279,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "JIOFIN",
+          "name": "Jio Financial",
+          "price": 201.34,
+          "changePct": 0.725,
+          "volume": 6568073,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "name": "JSW Steel",
+          "price": 1296.7,
+          "changePct": -0.796,
+          "volume": 535254,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank",
+          "price": 519.1,
+          "changePct": -0.498,
+          "volume": 7085739,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "LT",
+          "name": "Larsen & Toubro",
+          "price": 4193.5,
+          "changePct": -0.155,
+          "volume": 633781,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "M&M",
+          "name": "Mahindra & Mahindra",
+          "price": 3467.3,
+          "changePct": -0.374,
+          "volume": 1280834,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "MARUTI",
+          "name": "Maruti Suzuki",
+          "price": 13000.0,
+          "changePct": 0.947,
+          "volume": 438751,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "MAXHEALTH",
+          "name": "Max Healthcare",
+          "price": 1100.0,
+          "changePct": -1.416,
+          "volume": 407472,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "NESTLEIND",
+          "name": "Nestle India",
+          "price": 1310.0,
+          "changePct": 2.041,
+          "volume": 902500,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "NTPC",
+          "name": "NTPC",
+          "price": 315.9,
+          "changePct": -0.032,
+          "volume": 2906938,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ONGC",
+          "name": "ONGC",
+          "price": 216.65,
+          "changePct": -0.313,
+          "volume": 2538919,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "POWERGRID",
+          "name": "Power Grid",
+          "price": 272.25,
+          "changePct": -0.238,
+          "volume": 3037177,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "RELIANCE",
+          "name": "Reliance Industries",
+          "price": 1230.7,
+          "changePct": -0.024,
+          "volume": 6171177,
+          "asOf": "2027-01-01T10:09:30+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "SBILIFE",
+          "name": "SBI Life",
+          "price": 1677.7,
+          "changePct": -2.742,
+          "volume": 750454,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "SBIN",
+          "name": "State Bank of India",
+          "price": 1070.0,
+          "changePct": -1.2,
+          "volume": 5359811,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "SHRIRAMFIN",
+          "name": "Shriram Finance",
+          "price": 845.0,
+          "changePct": 0.38,
+          "volume": 1772565,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "name": "Sun Pharma",
+          "price": 2139.0,
+          "changePct": 0.14,
+          "volume": 1388801,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TATACONSUM",
+          "name": "Tata Consumer",
+          "price": 1088.1,
+          "changePct": 0.462,
+          "volume": 861089,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TATASTEEL",
+          "name": "Tata Steel",
+          "price": 155.2,
+          "changePct": -1.02,
+          "volume": 7764962,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TCS",
+          "name": "TCS",
+          "price": 2506.0,
+          "changePct": -0.512,
+          "volume": 1349521,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TECHM",
+          "name": "Tech Mahindra",
+          "price": 914.5,
+          "changePct": -0.381,
+          "volume": 2373427,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TITAN",
+          "name": "Titan",
+          "price": 4750.0,
+          "changePct": 0.614,
+          "volume": 272292,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TMPV",
+          "name": "Tata Motors PV",
+          "price": 247.75,
+          "changePct": 0.548,
+          "volume": 5758193,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TRENT",
+          "name": "Trent",
+          "price": 3423.0,
+          "changePct": 1.332,
+          "volume": 1171507,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "name": "UltraTech Cement",
+          "price": 11529.0,
+          "changePct": -0.526,
+          "volume": 153548,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "gainers": [
+        {
+          "symbol": "EICHERMOT",
+          "name": "Eicher Motors",
+          "price": 8846.0,
+          "changePct": 4.248,
+          "volume": 1198352,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "NESTLEIND",
+          "name": "Nestle India",
+          "price": 1310.0,
+          "changePct": 2.041,
+          "volume": 902500,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "AXISBANK",
+          "name": "Axis Bank",
+          "price": 1423.2,
+          "changePct": 1.534,
+          "volume": 3135869,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TRENT",
+          "name": "Trent",
+          "price": 3423.0,
+          "changePct": 1.332,
+          "volume": 1171507,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "MARUTI",
+          "name": "Maruti Suzuki",
+          "price": 13000.0,
+          "changePct": 0.947,
+          "volume": 438751,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "SBILIFE",
+          "name": "SBI Life",
+          "price": 1677.7,
+          "changePct": -2.742,
+          "volume": 750454,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ADANIPORTS",
+          "name": "Adani Ports",
+          "price": 1817.9,
+          "changePct": -2.158,
+          "volume": 1081416,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "CIPLA",
+          "name": "Cipla",
+          "price": 1482.1,
+          "changePct": -1.737,
+          "volume": 786091,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "INDIGO",
+          "name": "InterGlobe Aviation",
+          "price": 5300.0,
+          "changePct": -1.578,
+          "volume": 395560,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "MAXHEALTH",
+          "name": "Max Healthcare",
+          "price": 1100.0,
+          "changePct": -1.416,
+          "volume": 407472,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "source": "Yahoo Finance delayed quotes"
+    },
+    "next50": {
+      "label": "Nifty Next 50",
+      "rows": [
+        {
+          "symbol": "ABB",
+          "name": "ABB India",
+          "price": 7505.0,
+          "changePct": -1.237,
+          "volume": 58314,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ADANIENSOL",
+          "name": "Adani Energy Solutions",
+          "price": 1236.0,
+          "changePct": 0.382,
+          "volume": 515611,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ADANIGREEN",
+          "name": "Adani Green Energy",
+          "price": 1063.0,
+          "changePct": 0.151,
+          "volume": 678281,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "name": "Adani Power",
+          "price": 187.09,
+          "changePct": 0.236,
+          "volume": 12913958,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "AMBUJACEM",
+          "name": "Ambuja Cements",
+          "price": 321.85,
+          "changePct": 0.578,
+          "volume": 3238582,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "DMART",
+          "name": "Avenue Supermarts",
+          "price": 3486.5,
+          "changePct": 0.187,
+          "volume": 964156,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BAJAJHLDNG",
+          "name": "Bajaj Holdings",
+          "price": 11738.0,
+          "changePct": -0.719,
+          "volume": 10709,
+          "asOf": "2027-01-01T10:00:02+00:00",
+          "asOfIst": "01 Jan 2027, 15:30 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BANKBARODA",
+          "name": "Bank of Baroda",
+          "price": 286.8,
+          "changePct": -0.95,
+          "volume": 2146608,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BPCL",
+          "name": "BPCL",
+          "price": 288.8,
+          "changePct": -2.102,
+          "volume": 3931615,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BOSCHLTD",
+          "name": "Bosch",
+          "price": 2880.0,
+          "changePct": 0.876,
+          "volume": 861598,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BRITANNIA",
+          "name": "Britannia",
+          "price": 4599.0,
+          "changePct": 0.1,
+          "volume": 97909,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "CGPOWER",
+          "name": "CG Power",
+          "price": 749.9,
+          "changePct": -1.588,
+          "volume": 865080,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "CANBK",
+          "name": "Canara Bank",
+          "price": 120.53,
+          "changePct": 0.05,
+          "volume": 8610897,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "CHOLAFIN",
+          "name": "Cholamandalam Finance",
+          "price": 1742.7,
+          "changePct": 0.618,
+          "volume": 363075,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "CUMMINSIND",
+          "name": "Cummins India",
+          "price": 4191.9,
+          "changePct": -0.496,
+          "volume": 105744,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "DLF",
+          "name": "DLF",
+          "price": 780.0,
+          "changePct": -1.034,
+          "volume": 548437,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "DIVISLAB",
+          "name": "Divi's Labs",
+          "price": 13097.0,
+          "changePct": 0.13,
+          "volume": 226768,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "GAIL",
+          "name": "GAIL",
+          "price": 179.0,
+          "changePct": -1.789,
+          "volume": 1604213,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "GODREJCP",
+          "name": "Godrej Consumer",
+          "price": 841.9,
+          "changePct": 0.826,
+          "volume": 651243,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HDFCAMC",
+          "name": "HDFC AMC",
+          "price": 2677.0,
+          "changePct": -0.346,
+          "volume": 215524,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HAL",
+          "name": "Hindustan Aeronautics",
+          "price": 5380.5,
+          "changePct": -0.966,
+          "volume": 389086,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HINDZINC",
+          "name": "Hindustan Zinc",
+          "price": 527.0,
+          "changePct": -0.095,
+          "volume": 937139,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "POWERINDIA",
+          "name": "Hitachi Energy India",
+          "price": 30220.0,
+          "changePct": -0.592,
+          "volume": 43529,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "HYUNDAI",
+          "name": "Hyundai Motor India",
+          "price": 1820.1,
+          "changePct": 0.116,
+          "volume": 1518430,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "IOC",
+          "name": "Indian Oil",
+          "price": 144.71,
+          "changePct": -1.758,
+          "volume": 11906089,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "IRFC",
+          "name": "IRFC",
+          "price": 75.0,
+          "changePct": 0.402,
+          "volume": 8926935,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "JINDALSTEL",
+          "name": "Jindal Steel",
+          "price": 1084.0,
+          "changePct": -0.823,
+          "volume": 167725,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "LTM",
+          "name": "LTM",
+          "price": 4078.1,
+          "changePct": -0.631,
+          "volume": 67533,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "MAZDOCK",
+          "name": "Mazagon Dock",
+          "price": 1859.1,
+          "changePct": -0.37,
+          "volume": 220508,
+          "asOf": "2027-01-01T10:09:30+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "name": "Muthoot Finance",
+          "price": 2499.0,
+          "changePct": 2.213,
+          "volume": 481620,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "PIDILITIND",
+          "name": "Pidilite",
+          "price": 1585.6,
+          "changePct": -0.22,
+          "volume": 150697,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "POLYCAB",
+          "name": "Polycab",
+          "price": 7195.0,
+          "changePct": -1.438,
+          "volume": 236945,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "PFC",
+          "name": "Power Finance Corp",
+          "price": 310.5,
+          "changePct": 0.616,
+          "volume": 2628717,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "PNB",
+          "name": "Punjab National Bank",
+          "price": 141.2,
+          "changePct": -1.637,
+          "volume": 9804446,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "MOTHERSON",
+          "name": "Samvardhana Motherson",
+          "price": 163.3,
+          "changePct": -0.705,
+          "volume": 5902914,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ENRIN",
+          "name": "Siemens Energy India",
+          "price": 3326.7,
+          "changePct": 0.262,
+          "volume": 93934,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "SIEMENS",
+          "name": "Siemens",
+          "price": 3739.7,
+          "changePct": -1.1,
+          "volume": 75151,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "SOLARINDS",
+          "name": "Solar Industries",
+          "price": 20400.0,
+          "changePct": 0.741,
+          "volume": 79543,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "name": "TVS Motor",
+          "price": 4399.0,
+          "changePct": 1.638,
+          "volume": 598486,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TATACAP",
+          "name": "Tata Capital",
+          "price": 342.65,
+          "changePct": -0.349,
+          "volume": 282042,
+          "asOf": "2027-01-01T10:00:00+00:00",
+          "asOfIst": "01 Jan 2027, 15:30 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TMCV",
+          "name": "Tata Motors",
+          "price": 400.7,
+          "changePct": 3.14,
+          "volume": 6020030,
+          "asOf": "2027-01-01T09:59:59+00:00",
+          "asOfIst": "01 Jan 2027, 15:29 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TATAPOWER",
+          "name": "Tata Power",
+          "price": 324.75,
+          "changePct": 1.168,
+          "volume": 2603385,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TORNTPHARM",
+          "name": "Torrent Pharma",
+          "price": 5130.0,
+          "changePct": -1.061,
+          "volume": 209481,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "UNIONBANK",
+          "name": "Union Bank",
+          "price": 195.2,
+          "changePct": -0.989,
+          "volume": 5994698,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "VBL",
+          "name": "Varun Beverages",
+          "price": 404.0,
+          "changePct": -2.651,
+          "volume": 3097988,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "VAML",
+          "name": "Vedanta Aluminium",
+          "price": 344.95,
+          "changePct": -0.375,
+          "volume": 3173116,
+          "asOf": "2027-01-01T09:59:59+00:00",
+          "asOfIst": "01 Jan 2027, 15:29 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "VEDL",
+          "name": "Vedanta",
+          "price": 225.06,
+          "changePct": -1.721,
+          "volume": 5011730,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "IDEA",
+          "name": "Vodafone Idea",
+          "price": 10.03,
+          "changePct": -1.57,
+          "volume": 216425167,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "WIPRO",
+          "name": "Wipro",
+          "price": 184.0,
+          "changePct": -0.68,
+          "volume": 1985701,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "ZYDUSLIFE",
+          "name": "Zydus Lifesciences",
+          "price": 1303.0,
+          "changePct": 0.54,
+          "volume": 791396,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "gainers": [
+        {
+          "symbol": "TMCV",
+          "name": "Tata Motors",
+          "price": 400.7,
+          "changePct": 3.14,
+          "volume": 6020030,
+          "asOf": "2027-01-01T09:59:59+00:00",
+          "asOfIst": "01 Jan 2027, 15:29 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "name": "Muthoot Finance",
+          "price": 2499.0,
+          "changePct": 2.213,
+          "volume": 481620,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "name": "TVS Motor",
+          "price": 4399.0,
+          "changePct": 1.638,
+          "volume": 598486,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "TATAPOWER",
+          "name": "Tata Power",
+          "price": 324.75,
+          "changePct": 1.168,
+          "volume": 2603385,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BOSCHLTD",
+          "name": "Bosch",
+          "price": 2880.0,
+          "changePct": 0.876,
+          "volume": 861598,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "VBL",
+          "name": "Varun Beverages",
+          "price": 404.0,
+          "changePct": -2.651,
+          "volume": 3097988,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "BPCL",
+          "name": "BPCL",
+          "price": 288.8,
+          "changePct": -2.102,
+          "volume": 3931615,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "GAIL",
+          "name": "GAIL",
+          "price": 179.0,
+          "changePct": -1.789,
+          "volume": 1604213,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "IOC",
+          "name": "Indian Oil",
+          "price": 144.71,
+          "changePct": -1.758,
+          "volume": 11906089,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        },
+        {
+          "symbol": "VEDL",
+          "name": "Vedanta",
+          "price": 225.06,
+          "changePct": -1.721,
+          "volume": 5011730,
+          "asOf": "2027-01-01T10:09:29+00:00",
+          "asOfIst": "01 Jan 2027, 15:39 IST",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "source": "Yahoo Finance delayed quotes"
+    }
+  },
+  "universe": [
+    {
+      "symbol": "ADANIENT",
+      "name": "Adani Enterprises",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "name": "Adani Ports",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "name": "Asian Paints",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "AXISBANK",
+      "name": "Axis Bank",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "name": "Bajaj Auto",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "name": "Bajaj Finserv",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "BEL",
+      "name": "Bharat Electronics",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "name": "Bharti Airtel",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "BSE",
+      "name": "BSE",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "CIPLA",
+      "name": "Cipla",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "COALINDIA",
+      "name": "Coal India",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "Dr Reddy's Labs",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "name": "Eicher Motors",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "ETERNAL",
+      "name": "Eternal",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "GRASIM",
+      "name": "Grasim",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC Life",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "HINDALCO",
+      "name": "Hindalco",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "name": "Hindustan Unilever",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "INDIGO",
+      "name": "InterGlobe Aviation",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "INFY",
+      "name": "Infosys",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "JIOFIN",
+      "name": "Jio Financial",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "LT",
+      "name": "Larsen & Toubro",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "M&M",
+      "name": "Mahindra & Mahindra",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "MARUTI",
+      "name": "Maruti Suzuki",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "name": "Max Healthcare",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "name": "Nestle India",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "NTPC",
+      "name": "NTPC",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "ONGC",
+      "name": "ONGC",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "POWERGRID",
+      "name": "Power Grid",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "SBILIFE",
+      "name": "SBI Life",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "SBIN",
+      "name": "State Bank of India",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "name": "Shriram Finance",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharma",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "TATACONSUM",
+      "name": "Tata Consumer",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "name": "Tata Steel",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "TCS",
+      "name": "TCS",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "TECHM",
+      "name": "Tech Mahindra",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "TITAN",
+      "name": "Titan",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "TMPV",
+      "name": "Tata Motors PV",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "TRENT",
+      "name": "Trent",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement",
+      "universe": "nifty50"
+    },
+    {
+      "symbol": "ABB",
+      "name": "ABB India",
+      "universe": "next50"
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "name": "Adani Energy Solutions",
+      "universe": "next50"
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "name": "Adani Green Energy",
+      "universe": "next50"
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "name": "Adani Power",
+      "universe": "next50"
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "name": "Ambuja Cements",
+      "universe": "next50"
+    },
+    {
+      "symbol": "DMART",
+      "name": "Avenue Supermarts",
+      "universe": "next50"
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "name": "Bajaj Holdings",
+      "universe": "next50"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "name": "Bank of Baroda",
+      "universe": "next50"
+    },
+    {
+      "symbol": "BPCL",
+      "name": "BPCL",
+      "universe": "next50"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "name": "Bosch",
+      "universe": "next50"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "name": "Britannia",
+      "universe": "next50"
+    },
+    {
+      "symbol": "CGPOWER",
+      "name": "CG Power",
+      "universe": "next50"
+    },
+    {
+      "symbol": "CANBK",
+      "name": "Canara Bank",
+      "universe": "next50"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "name": "Cholamandalam Finance",
+      "universe": "next50"
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "name": "Cummins India",
+      "universe": "next50"
+    },
+    {
+      "symbol": "DLF",
+      "name": "DLF",
+      "universe": "next50"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "name": "Divi's Labs",
+      "universe": "next50"
+    },
+    {
+      "symbol": "GAIL",
+      "name": "GAIL",
+      "universe": "next50"
+    },
+    {
+      "symbol": "GODREJCP",
+      "name": "Godrej Consumer",
+      "universe": "next50"
+    },
+    {
+      "symbol": "HDFCAMC",
+      "name": "HDFC AMC",
+      "universe": "next50"
+    },
+    {
+      "symbol": "HAL",
+      "name": "Hindustan Aeronautics",
+      "universe": "next50"
+    },
+    {
+      "symbol": "HINDZINC",
+      "name": "Hindustan Zinc",
+      "universe": "next50"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "name": "Hitachi Energy India",
+      "universe": "next50"
+    },
+    {
+      "symbol": "HYUNDAI",
+      "name": "Hyundai Motor India",
+      "universe": "next50"
+    },
+    {
+      "symbol": "IOC",
+      "name": "Indian Oil",
+      "universe": "next50"
+    },
+    {
+      "symbol": "IRFC",
+      "name": "IRFC",
+      "universe": "next50"
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "name": "Jindal Steel",
+      "universe": "next50"
+    },
+    {
+      "symbol": "LTM",
+      "name": "LTM",
+      "universe": "next50"
+    },
+    {
+      "symbol": "MAZDOCK",
+      "name": "Mazagon Dock",
+      "universe": "next50"
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "name": "Muthoot Finance",
+      "universe": "next50"
+    },
+    {
+      "symbol": "PIDILITIND",
+      "name": "Pidilite",
+      "universe": "next50"
+    },
+    {
+      "symbol": "POLYCAB",
+      "name": "Polycab",
+      "universe": "next50"
+    },
+    {
+      "symbol": "PFC",
+      "name": "Power Finance Corp",
+      "universe": "next50"
+    },
+    {
+      "symbol": "PNB",
+      "name": "Punjab National Bank",
+      "universe": "next50"
+    },
+    {
+      "symbol": "MOTHERSON",
+      "name": "Samvardhana Motherson",
+      "universe": "next50"
+    },
+    {
+      "symbol": "ENRIN",
+      "name": "Siemens Energy India",
+      "universe": "next50"
+    },
+    {
+      "symbol": "SIEMENS",
+      "name": "Siemens",
+      "universe": "next50"
+    },
+    {
+      "symbol": "SOLARINDS",
+      "name": "Solar Industries",
+      "universe": "next50"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "name": "TVS Motor",
+      "universe": "next50"
+    },
+    {
+      "symbol": "TATACAP",
+      "name": "Tata Capital",
+      "universe": "next50"
+    },
+    {
+      "symbol": "TMCV",
+      "name": "Tata Motors",
+      "universe": "next50"
+    },
+    {
+      "symbol": "TATAPOWER",
+      "name": "Tata Power",
+      "universe": "next50"
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "name": "Torrent Pharma",
+      "universe": "next50"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "name": "Union Bank",
+      "universe": "next50"
+    },
+    {
+      "symbol": "VBL",
+      "name": "Varun Beverages",
+      "universe": "next50"
+    },
+    {
+      "symbol": "VAML",
+      "name": "Vedanta Aluminium",
+      "universe": "next50"
+    },
+    {
+      "symbol": "VEDL",
+      "name": "Vedanta",
+      "universe": "next50"
+    },
+    {
+      "symbol": "IDEA",
+      "name": "Vodafone Idea",
+      "universe": "next50"
+    },
+    {
+      "symbol": "WIPRO",
+      "name": "Wipro",
+      "universe": "next50"
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "name": "Zydus Lifesciences",
+      "universe": "next50"
+    }
+  ],
+  "xrayCount": 100,
+  "fundsAsOf": "01-Jan-2027",
+  "fundSource": "AMFI NAVAll.txt",
+  "fundCount": 14580,
+  "fundScores": {
+    "143269": {
+      "code": "143269",
+      "name": "Parag Parikh Liquid Fund - Direct Plan - Growth",
+      "historyPoints": 2435,
+      "historyAsOf": "2026-12-27",
+      "return1y": 5.37,
+      "maxDrawdown": -0.01,
+      "score": 55.4,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "147481": {
+      "code": "147481",
+      "name": "Parag Parikh ELSS Tax Saver Fund - Direct Plan - Growth",
+      "historyPoints": 1826,
+      "historyAsOf": "2026-12-24",
+      "return1y": -3.63,
+      "maxDrawdown": -14.75,
+      "score": 31.6,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "154043": {
+      "code": "154043",
+      "name": "Abakkus Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 244,
+      "historyAsOf": "2026-12-24",
+      "return1y": null,
+      "maxDrawdown": -10.68,
+      "score": 39.3,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "120564": {
+      "code": "120564",
+      "name": "Aditya Birla Sun Life Flexi Cap Fund - Direct Plan - GROWTH",
+      "historyPoints": 3439,
+      "historyAsOf": "2026-12-24",
+      "return1y": 7.7,
+      "maxDrawdown": -17.02,
+      "score": 40.7,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "151895": {
+      "code": "151895",
+      "name": "Bajaj Finserv Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 826,
+      "historyAsOf": "2026-12-24",
+      "return1y": 12.41,
+      "maxDrawdown": -17.53,
+      "score": 44.9,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "118424": {
+      "code": "118424",
+      "name": "BANDHAN Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 3450,
+      "historyAsOf": "2026-12-24",
+      "return1y": 1.22,
+      "maxDrawdown": -16.9,
+      "score": 34.3,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "148404": {
+      "code": "148404",
+      "name": "BANK OF INDIA FLEXI CAP FUND - Direct Plan - Growth",
+      "historyPoints": 1601,
+      "historyAsOf": "2026-12-24",
+      "return1y": 13.23,
+      "maxDrawdown": -23.73,
+      "score": 43.2,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "150387": {
+      "code": "150387",
+      "name": "Baroda BNP Paribas Flexi Cap Fund - Direct Plan - Growth Option",
+      "historyPoints": 1069,
+      "historyAsOf": "2026-12-24",
+      "return1y": 3.84,
+      "maxDrawdown": -20.4,
+      "score": 33.8,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "153738": {
+      "code": "153738",
+      "name": "Capitalmind Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 342,
+      "historyAsOf": "2026-12-24",
+      "return1y": 5.89,
+      "maxDrawdown": -10.06,
+      "score": 45.8,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "119076": {
+      "code": "119076",
+      "name": "DSP Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 3442,
+      "historyAsOf": "2026-12-24",
+      "return1y": 3.57,
+      "maxDrawdown": -17.6,
+      "score": 36.0,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "140353": {
+      "code": "140353",
+      "name": "Edelweiss Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 2486,
+      "historyAsOf": "2026-12-24",
+      "return1y": 3.48,
+      "maxDrawdown": -19.03,
+      "score": 34.5,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "118535": {
+      "code": "118535",
+      "name": "Franklin India Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 3441,
+      "historyAsOf": "2026-12-24",
+      "return1y": 0.92,
+      "maxDrawdown": -16.38,
+      "score": 34.5,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "118955": {
+      "code": "118955",
+      "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
+      "historyPoints": 3441,
+      "historyAsOf": "2026-12-24",
+      "return1y": 7.96,
+      "maxDrawdown": -13.32,
+      "score": 44.6,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "151379": {
+      "code": "151379",
+      "name": "ITI Flexi Cap Fund - Direct Plan - Growth Option",
+      "historyPoints": 942,
+      "historyAsOf": "2026-12-24",
+      "return1y": 20.21,
+      "maxDrawdown": -21.44,
+      "score": 50.2,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "120264": {
+      "code": "120264",
+      "name": "LIC MF Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 3430,
+      "historyAsOf": "2026-12-24",
+      "return1y": 11.92,
+      "maxDrawdown": -23.22,
+      "score": 41.9,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "129046": {
+      "code": "129046",
+      "name": "Motilal Oswal Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 3115,
+      "historyAsOf": "2026-12-24",
+      "return1y": 7.6,
+      "maxDrawdown": -21.55,
+      "score": 37.6,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "143793": {
+      "code": "143793",
+      "name": "Navi Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 2083,
+      "historyAsOf": "2026-12-24",
+      "return1y": 8.95,
+      "maxDrawdown": -19.28,
+      "score": 39.7,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "149094": {
+      "code": "149094",
+      "name": "Nippon India Flexi Cap Fund - Direct Plan - Growth Option",
+      "historyPoints": 1318,
+      "historyAsOf": "2026-12-24",
+      "return1y": 2.79,
+      "maxDrawdown": -19.8,
+      "score": 33.0,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "154225": {
+      "code": "154225",
+      "name": "Old Bridge Flexi Cap Fund - Direct Plan - Direct Growth",
+      "historyPoints": 201,
+      "historyAsOf": "2026-12-24",
+      "return1y": null,
+      "maxDrawdown": -11.53,
+      "score": 38.5,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "133839": {
+      "code": "133839",
+      "name": "PGIM India Flexi Cap Fund - Direct Plan - Direct Growth",
+      "historyPoints": 2908,
+      "historyAsOf": "2026-12-24",
+      "return1y": 8.33,
+      "maxDrawdown": -17.29,
+      "score": 41.0,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "122639": {
+      "code": "122639",
+      "name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 3340,
+      "historyAsOf": "2026-12-24",
+      "return1y": 1.64,
+      "maxDrawdown": -10.98,
+      "score": 40.7,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "120843": {
+      "code": "120843",
+      "name": "Quant Flexi Cap Fund - Direct Plan - Growth Option",
+      "historyPoints": 3443,
+      "historyAsOf": "2026-12-24",
+      "return1y": 6.92,
+      "maxDrawdown": -24.71,
+      "score": 36.9,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "144546": {
+      "code": "144546",
+      "name": "Tata Flexi Cap Fund - Direct Plan - Growth Option",
+      "historyPoints": 2040,
+      "historyAsOf": "2026-12-24",
+      "return1y": -2.99,
+      "maxDrawdown": -14.58,
+      "score": 32.4,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    },
+    "118883": {
+      "code": "118883",
+      "name": "Taurus Flexi Cap Fund - Direct Plan - Growth",
+      "historyPoints": 3441,
+      "historyAsOf": "2026-12-24",
+      "return1y": 13.59,
+      "maxDrawdown": -20.89,
+      "score": 43.6,
+      "source": "AMFI NAV via mfapi.in",
+      "note": "Score uses trailing NAV return and drawdown only. It is a research screen, not advice."
+    }
+  },
+  "notes": [
+    "AMFI schemes 14580"
+  ]
+}

@@ -146,7 +146,7 @@ async function fetchJson(path) {
 }
 
 async function loadMarket() {
-  const files = ["status", "macro", "mood", "navs", "nav-history", "news", "backtests", "quality", "mf-seed", "watchlist", "backtest-history"];
+  const files = ["status", "macro", "mood", "navs", "nav-history", "news", "backtests", "quality", "mf-seed", "watchlist", "backtest-history", "quotes"];
   const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || "{}");
   const next = { ...cached };
   await Promise.all(files.map(async (name) => {
@@ -415,6 +415,15 @@ function morePage() {
   return `<section class="card"><h2>More</h2><div class="more-list">${items.map(([id, label]) => `<button class="btn secondary" data-go="${id}" type="button">${label}</button>`).join("")}</div></section>`;
 }
 
+function quoteBlock(id) {
+  const row = (state.market.quotes?.quotes || []).find((q) => q.id === id);
+  if (!row || row.price == null) return null;
+  return {
+    latest: row.price,
+    asOf: `${row.source || "Yahoo Finance"} · as of ${row.asOf || "N/A"} · delayed`,
+  };
+}
+
 function homePage() {
   const mood = state.market.mood || {};
   const macro = state.market.macro || {};
@@ -425,12 +434,13 @@ function homePage() {
   const paperPnl = paperValue() - Number(state.user.paper.startCash || PAPER_START);
   const model = state.market.backtests?.modelHealth || {};
   const macroCards = [
-    ["Brent", macro.brent, "#macro"],
+    ["Brent", quoteBlock("brent") || macro.brent, "#macro"],
     ["Gas", macro.gas, "#macro"],
-    ["USD/INR", macro.usdinr, "#macro"],
-    ["Gold", macro.gold, "#macro"],
+    ["USD/INR", quoteBlock("usdinr") || macro.usdinr, "#macro"],
+    ["Gold", quoteBlock("gold") || macro.gold, "#macro"],
     ["India 10Y", null, "#macro"],
-    ["India VIX", null, "#mood"],
+    ["India VIX", quoteBlock("vix"), "#macro"],
+    ["Nifty 50", quoteBlock("nifty"), "#macro"],
     ["FII/DII", null, "#macro"],
   ];
   return `
@@ -599,10 +609,12 @@ function newsPage(link) {
 function macroPage() {
   const macro = state.market.macro || {};
   const blocks = ["brent", "gas", "usdinr", "gold"].map((k) => macro[k]).filter(Boolean);
+  const delayed = state.market.quotes?.quotes || [];
   return `<section class="stack">
-    <article class="card"><h2>India macro</h2><p>${esc(whatThisMeans())}</p><p>Mood: <a href="#mood">${esc(state.market.mood?.label || "—")}</a></p></article>
+    <article class="card"><h2>India macro</h2><p>${esc(whatThisMeans())}</p><p>Mood: <a href="#mood">${esc(state.market.mood?.label || "—")}</a></p><p class="small muted">${esc(state.market.quotes?.note || "Delayed prints, not live ticks.")}</p></article>
+    <article class="card"><h3>Delayed market prints</h3><div class="grid cards">${delayed.map((q) => `<div><div class="small muted">${esc(q.label)}</div><strong>${q.price ?? "N/A"}</strong><div class="small muted">${esc(q.source || "N/A")} · as of ${esc(q.asOf || "N/A")} · delayed${q.stale ? " · previous print" : ""}</div></div>`).join("") || "<p>No delayed prints stored yet.</p>"}</div></article>
     ${blocks.map((b) => `<article class="card"><h3>${esc(b.name)}</h3><div class="kpi">${b.latest}</div><p class="small muted">${esc(b.unit)} · ${esc(b.asOf)} · ${esc(b.source)}</p><canvas class="chart" data-series="${esc(b.name)}"></canvas></article>`).join("")}
-    <article class="card"><h3>Not stored</h3><ul>${Object.entries(macro.unavailable || {}).map(([k, v]) => `<li><strong>${esc(k)}</strong>: ${esc(v)}</li>`).join("")}</ul></article>
+    <article class="card"><h3>Still not stored</h3><ul>${Object.entries(macro.unavailable || {}).map(([k, v]) => `<li><strong>${esc(k)}</strong>: ${esc(v)}</li>`).join("")}</ul></article>
     <article class="card"><h3>Sector impact</h3><ul>${Object.entries(SECTOR_LINKS).map(([k, v]) => `<li><strong>${esc(k)}</strong>: ${esc(v)}</li>`).join("")}</ul></article>
   </section>`;
 }

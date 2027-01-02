@@ -1,0 +1,148 @@
+{
+  "delayedNote": "Delayed end-of-day or delayed vendor prints, not live ticks.",
+  "nifty": {
+    "label": "Nifty 50",
+    "unit": "index points",
+    "price": 25275.5,
+    "changePct": -0.136,
+    "source": "Yahoo Finance",
+    "asOf": "2027-01-01T10:11:11+00:00",
+    "asOfIst": "01 Jan 2027, 15:41 IST",
+    "note": "Yahoo Finance delayed index print.",
+    "delayed": true
+  },
+  "banknifty": {
+    "label": "Bank Nifty",
+    "unit": "index points",
+    "price": 62838.0,
+    "changePct": -0.193,
+    "source": "Yahoo Finance",
+    "asOf": "2027-01-01T10:11:12+00:00",
+    "asOfIst": "01 Jan 2027, 15:41 IST",
+    "note": "Yahoo Finance delayed index print.",
+    "delayed": true
+  },
+  "vix": {
+    "label": "India VIX",
+    "unit": "index points",
+    "price": 13.365,
+    "changePct": -0.1681,
+    "source": "Yahoo Finance",
+    "asOf": "2027-01-01T10:14:47+00:00",
+    "asOfIst": "01 Jan 2027, 15:44 IST",
+    "note": "Yahoo Finance delayed index print.",
+    "delayed": true
+  },
+  "usdinr": {
+    "label": "USD/INR",
+    "unit": "INR per USD",
+    "price": 93.55,
+    "changePct": -0.0321,
+    "source": "Yahoo Finance",
+    "asOf": "2027-01-02T03:30:05+00:00",
+    "asOfIst": "02 Jan 2027, 09:00 IST",
+    "note": "Yahoo Finance delayed spot. This is not the RBI/FBIL reference rate.",
+    "delayed": true
+  },
+  "brent": {
+    "label": "Brent",
+    "unit": "USD per barrel",
+    "price": 90.26,
+    "changePct": 48.33196384552178,
+    "source": "Yahoo Finance",
+    "asOf": "2026-12-31T21:59:50+00:00",
+    "asOfIst": "01 Jan 2027, 03:29 IST",
+    "note": "Yahoo Finance continuous Brent futures, delayed.",
+    "delayed": true
+  },
+  "wti": {
+    "label": "WTI",
+    "unit": "USD per barrel",
+    "price": 80.64,
+    "changePct": 40.438871473354226,
+    "source": "Yahoo Finance",
+    "asOf": "2026-12-31T21:59:58+00:00",
+    "asOfIst": "01 Jan 2027, 03:29 IST",
+    "note": "Yahoo Finance continuous WTI futures, delayed.",
+    "delayed": true
+  },
+  "brentInr": {
+    "label": "Brent in INR",
+    "unit": "INR per barrel",
+    "price": 8443.82,
+    "changePct": null,
+    "source": "Yahoo Finance Brent × Yahoo Finance USD/INR",
+    "asOfIst": "01 Jan 2027, 03:29 IST",
+    "note": "Converted from delayed Brent futures and delayed USD/INR. Not an MCX print.",
+    "delayed": true
+  },
+  "gold24k": {
+    "label": "Gold 24K / 999",
+    "unit": "INR per 10g",
+    "price": 123841.0,
+    "source": "IBJA PM rate",
+    "asOfIst": "2027-01-01",
+    "note": "IBJA benchmark, without 3% GST and making charges.",
+    "delayed": true
+  },
+  "gold22k": {
+    "label": "Gold 22K / 916",
+    "unit": "INR per 10g",
+    "price": 113438.0,
+    "source": "IBJA PM rate",
+    "asOfIst": "2027-01-01",
+    "note": "IBJA benchmark, without 3% GST and making charges.",
+    "delayed": true
+  },
+  "silver": {
+    "label": "Silver 999",
+    "unit": "INR per kg",
+    "price": 147825.0,
+    "source": "IBJA PM rate",
+    "asOfIst": "2027-01-01",
+    "note": "IBJA benchmark, without 3% GST and making charges.",
+    "delayed": true
+  },
+  "fii": {
+    "ok": true,
+    "source": "NSE India FII/DII cash-market report",
+    "asOfIst": "2027-01-01",
+    "unit": "INR crore",
+    "latest": {
+      "day": "2027-01-01",
+      "fiiBuy": 1312.25,
+      "fiiSell": 1995.9,
+      "fiiNet": -683.65,
+      "diiBuy": 9280.52,
+      "diiSell": 10496.13,
+      "diiNet": -1215.61
+    },
+    "fii": {
+      "mtd": -683.65,
+      "ytd": -683.65,
+      "from": "2027-01-01",
+      "note": "Totals use stored NSE cash-market prints from 2027-01-01 onward. Earlier days are not filled in."
+    },
+    "dii": {
+      "mtd": -1215.61,
+      "ytd": -1215.61,
+      "from": "2027-01-01",
+      "note": "Totals use stored NSE cash-market prints from 2027-01-01 onward. Earlier days are not filled in."
+    },
+    "note": "Daily cash-market gross buy, gross sell and net. History grows as each successful run stores that day's NSE print."
+  },
+  "gsec10y": {
+    "label": "India 10Y G-sec yield",
+    "price": null,
+    "source": "N/A",
+    "asOfIst": "N/A",
+    "note": "No free keyless daily 10Y yield print was reachable from this updater. FRED and Investing.com did not return a usable series. The field stays N/A.",
+    "delayed": true
+  },
+  "updatedAt": "2027-01-02T10:04:42+00:00",
+  "updatedAtIst": "02 Jan 2027, 15:34 IST",
+  "notes": [
+    "IBJA PM rates for 2027-01-01",
+    "NSE FII/DII 2027-01-01"
+  ]
+}

@@ -396,7 +396,7 @@
       .catch(function () {
         if (projectGrid) {
           projectGrid.innerHTML =
-            "<p class='muted'>Projects could not be loaded. Open <a href='https://indian-stock-quant.apps.grok.bot' rel='noopener noreferrer' target='_blank'>Indian Stock Quant</a> directly.</p>";
+            "<p class='muted'>Projects could not be loaded. Open <a href='quant/'>Indian Stock Quant</a> directly.</p>";
         }
       });
   }
